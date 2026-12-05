@@ -149,6 +149,48 @@ select{background:var(--panel2);color:var(--fg);border:2px solid var(--line);bor
 }
 @media (prefers-reduced-motion:reduce){.btn{transition:none}}
 #b-quit[hidden]{display:none}
+.szcard{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.szcard h3{font-size:15px;color:var(--accent)}.szcard p{margin:0}
+.szgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.szgrid .wide{grid-column:1/-1}
+#sz-budget{font-size:15px}#sz-budget b{font-family:var(--display);color:var(--accent);font-size:20px;font-weight:400}
+.win{color:#5ee08a}.lose{color:var(--hot)}
+#sz-budget .win{border:1px solid var(--line);border-radius:20px;padding:2px 10px;font-size:12px;color:var(--mute)}#sz-budget .win.on{color:#5ee08a;border-color:#5ee08a}
+.sztabs{display:flex;gap:6px;flex-wrap:wrap}
+.szt{background:var(--panel2);color:var(--fg);border:2px solid transparent;border-radius:6px;padding:8px 16px;font-family:var(--display);font-size:13px;letter-spacing:.04em}
+.szt.on{border-color:var(--accent);color:var(--accent)}.szt:hover{border-color:var(--line)}
+.szflash.draw{background:#2c3140;border-color:#9aa3b5;color:#e4e8f1}.szflash.loss{background:#3a1820;border-color:#ff6a75;color:#ffe0e3}
+.szflash{background:#17331f;border:1px solid #5ee08a;color:#d9ffe5;border-radius:8px;padding:8px 14px;font-weight:600}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid #fff;margin:0 6px;vertical-align:-1px}
+.szfix{display:flex;align-items:center;gap:4px;flex-wrap:wrap;font-size:18px}
+.sznews{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;color:var(--fg);font-size:14px}
+.fm{display:inline-block;font-style:normal;font-weight:700;font-size:11px;width:20px;height:20px;line-height:20px;text-align:center;border-radius:4px;margin-right:3px;color:#0a0e1a}
+.fm.W{background:#5ee08a}.fm.D{background:#c9ced9}.fm.L{background:#ff6a75}
+.sztw{overflow-x:auto}.szt2{width:100%;border-collapse:collapse;font-size:14px}
+.szt2 th,.szt2 td{padding:6px 8px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}.szt2 th{color:var(--mute);font-weight:600;font-size:12px}
+.szt2 .l{text-align:left}.szt2 tr.me td{background:#262f55;font-weight:700}
+.szt2 tr.z1 td:first-child{box-shadow:inset 4px 0 #4aa3ff}.szt2 tr.z2 td:first-child{box-shadow:inset 4px 0 #ff9f43}.szt2 tr.z3 td:first-child{box-shadow:inset 4px 0 #ff4d5a}
+.zk{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:-1px}.zk.z1{background:#4aa3ff}.zk.z2{background:#ff9f43}.zk.z3{background:#ff4d5a}
+.szlist{display:flex;flex-direction:column;gap:3px}.szlist h3{margin:10px 0 2px;font-size:14px;color:var(--accent)}
+.szr{display:grid;grid-template-columns:56px 1fr 40px 40px 32px 70px 86px 100px;align-items:center;gap:8px;background:var(--panel2);border-radius:6px;padding:5px 10px;min-height:38px}
+.szr.st{grid-template-columns:36px 1fr 80px 40px}.szr.f3{grid-template-columns:36px 1fr 100px}.szr .vl{text-align:right}
+.szr.cur{outline:2px solid var(--accent)}
+.szr.ph{grid-template-columns:56px 170px 44px 40px 40px 32px 1fr 86px 100px}.szr .pf{width:40px;height:40px;border-radius:50%;background:#222c52;justify-self:center}
+.szr .n{color:var(--mute);font-size:13px}.szr .ag{color:var(--mute);font-size:13px;text-align:center}
+.nin{width:50px;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:5px;padding:3px 2px 3px 6px;font:inherit;font-size:13px}.nin:focus{border-color:var(--accent);outline:0}
+.acgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}.acd{display:grid;grid-template-columns:72px 1fr;gap:10px;align-items:center;background:var(--panel2);border-radius:8px;padding:8px 10px}
+.acd canvas{width:72px;height:72px;border-radius:8px;background:#222c52}.aci{display:flex;flex-direction:column;gap:2px}.aci .ovr{color:var(--accent);font-family:var(--display);font-weight:400}.stars{color:#ffd23f;letter-spacing:1px}.gem{background:#ffd23f;color:#14210a;border-radius:4px;font-size:10px;padding:1px 6px;margin-left:4px;vertical-align:1px;text-transform:uppercase;letter-spacing:.04em}.acb{grid-column:1/-1;display:flex;gap:8px;justify-content:flex-end}
+.szcard h4{margin:6px 0 2px;font-size:13px;color:var(--mute)}.szr .nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.szr .ps{font-size:11px;text-align:center;border-radius:4px;padding:2px 0;background:#2a3560}.szr .ov{font-family:var(--display);color:var(--accent);text-align:center}
+.szr .vl,.szr .cl,.szr .gl,.szr .rs{color:var(--mute);font-size:13px;white-space:nowrap}
+.sb{padding:5px 12px;font-size:12px;box-shadow:none;min-width:92px}
+.szfilter{display:flex;gap:12px;flex-wrap:wrap}.szfilter label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--mute)}
+.szfilter input,.szfilter select{background:var(--panel2);color:var(--fg);border:2px solid var(--line);border-radius:6px;padding:7px 9px;font:inherit;min-width:130px}
+.szfilter input:focus{border-color:var(--accent);outline:0}
+.mdnav{display:flex;align-items:center;justify-content:space-between;gap:8px}.mdnav .btn{padding:4px 14px}
+.szm{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;background:var(--panel2);border-radius:6px;padding:6px 10px;font-size:14px}.szm.me{outline:2px solid var(--accent)}
+.szm .r{text-align:right}.szm b{font-family:var(--display);color:var(--accent)}
+.sztile span{font-size:11px}
+@media(max-width:640px){.szr.ph{grid-template-columns:46px 1fr 34px 30px 26px 24px 56px 76px}.szr .pf{width:32px;height:32px}.szr{grid-template-columns:46px 1fr 30px 26px 24px 56px 76px;gap:5px;padding:5px 6px}.nin{width:42px}.sb{min-width:78px;padding:5px 6px}.szr.f3{grid-template-columns:28px 1fr 80px}.szr.st{grid-template-columns:28px 1fr 34px}.szr .cl,.szr .gl{display:none}.fmh{display:none}}
 .friend{display:flex;flex-direction:column;gap:14px;max-width:520px}.friend p{margin:0;color:var(--mute)}
 .code{font-family:var(--display);font-size:clamp(54px,14vw,96px);letter-spacing:.18em;color:var(--accent);background:var(--panel2);border:2px solid var(--line);border-radius:10px;padding:8px 14px 8px 28px;text-align:center}
 #f-in{font-family:var(--display);font-size:42px;letter-spacing:.3em;text-transform:uppercase;text-align:center;width:6.2em;background:var(--panel2);color:var(--fg);border:2px solid var(--line);border-radius:10px;padding:8px 8px 8px 22px}
@@ -175,7 +217,7 @@ body.touch #legend{display:none}
   <canvas id="hero" width="720" height="200" aria-hidden="true"></canvas>
   <h1>Premier<br>Fives</h1>
   <p class="sub">Five-a-side arcade football with all 20 top-flight clubs. Pick a side, set your five, beat the CPU.</p>
-  <div class="row" style="justify-content:center"><button class="btn" id="b-play">Quick Play</button><button class="btn" id="b-friend">Play with a Friend</button></div>
+  <div class="row" style="justify-content:center"><button class="btn" id="b-play">Quick Play</button><button class="btn" id="b-sz">Season Mode</button><button class="btn" id="b-friend">Play a Friend</button><button class="btn ghost" id="b-szc" hidden>Continue Season</button></div>
   <div class="keys" aria-label="Controls">
     <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move</span>
     <span><kbd>K</kbd> pass</span>
@@ -194,6 +236,23 @@ body.touch #legend{display:none}
   <div class="friend" id="f-host" hidden><p>Give your friend this code:</p><div class="code" id="f-code">----</div><p class="hint" id="f-hs">Waiting for your friend to join...</p></div>
   <div class="friend" id="f-join" hidden><p>Type the host's code:</p><input id="f-in" maxlength="4" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Game code"><div class="row"><button class="btn" id="b-go">Join</button></div><p class="hint" id="f-js"></p></div>
   <p class="hint" id="f-note"></p>
+</section>
+
+<section class="screen" id="s-szstart" hidden>
+  <div class="top"><h2>Season mode: choose your club</h2><div class="row"><button class="btn ghost" id="b-szback0">Back</button><button class="btn" id="b-szgo" disabled>Start season</button></div></div>
+  <div class="tiles" id="sz-tiles"></div>
+  <div class="szcard" id="sz-info"></div>
+  <p class="hint" id="sz-warn"></p>
+</section>
+
+<section class="screen" id="s-season" hidden>
+  <div class="top">
+    <div class="row"><canvas id="sz-crest" width="64" height="64" style="width:52px;height:52px"></canvas><div><h2 id="sz-title"></h2><div class="mute" id="sz-sub"></div></div></div>
+    <div class="row"><div id="sz-budget"></div><button class="btn ghost" id="b-szmenu">Save &amp; exit</button><button class="btn ghost" id="b-szsim">Sim matchday</button><button class="btn" id="b-szplay">Play matchday</button></div>
+  </div>
+  <div class="sztabs" id="sz-tabs"></div>
+  <div class="szflash" id="sz-flash" hidden></div>
+  <div id="sz-body"></div>
 </section>
 
 <section class="screen" id="s-teams" hidden>
@@ -232,7 +291,7 @@ body.touch #legend{display:none}
 <section class="screen" id="s-lineup" hidden>
   <div class="top">
     <h2 id="lu-title">Lineup</h2>
-    <div class="row"><div class="vs" id="lu-vs"></div><button class="btn ghost" id="b-back2">Back</button><button class="btn" id="b-kick">Kick off</button></div>
+    <div class="row"><div class="vs" id="lu-vs"></div><button class="btn ghost" id="b-back2">Back</button><button class="btn ghost" id="b-szsim2" hidden>Sim match</button><button class="btn" id="b-kick">Kick off</button></div>
   </div>
   <div class="row"><div class="forms" id="forms"></div><button class="btn ghost" id="b-auto" style="padding:6px 12px;font-size:12px">Auto pick best five</button></div>
   <p class="hint">Pick a slot on the pitch, then a player from the squad to put him there. Anyone can play anywhere, but players do best in their own position. The goalkeeper slot needs a real keeper. Below the pitch, pick a bench slot the same way to choose your five substitutes.</p>
@@ -773,6 +832,17 @@ const FACIALS = ['', 'st', 'mu', 'bd', 'gt', 'gs', 'hs'];
 const SKIN = ['#f7d9c4', '#e9bb92', '#c68a58', '#8a5632', '#523020'];
 const POSIDX = { GK: 0, DF: 1, MF: 2, FW: 3 };
 const ROLE2POS = { G: 'GK', D: 'DF', M: 'MF', F: 'FW' };
+const GK_KIT_AWAY = { body: '#ffd400', accent: '#d9a900', pattern: 'solid', shorts: '#3a2f00', socks: '#ffd400', numColor: '#3a2f00' };
+const GK_KIT_PINK = { body: '#ff2fa8', accent: '#c4157f', pattern: 'solid', shorts: '#4a0630', socks: '#ff2fa8', numColor: '#4a0630' };
+const GK_KIT_PURPLE = { body: '#7a2fd0', accent: '#4f1a96', pattern: 'solid', shorts: '#2a0d54', socks: '#7a2fd0', numColor: '#ffffff' };
+function gkKitFor(side, m) {
+  if (side !== 'away') return GK_KIT;
+  if (m && m.teams && m.kits && m.teams.away.id === 'lee' && colDist(m.kits.away.body, ALT_KITS.lee.body) < 60)   // Leeds in yellow
+    return m.teams.home.id === 'sun' && colDist(m.kits.home.body, ALT_KITS.sun.body) < 90 ? GK_KIT_PURPLE : GK_KIT_PINK;
+  if (m && m.teams && m.kits && m.teams.home.id === 'lee' && colDist(m.kits.home.body, ALT_KITS.lee.body) < 60)   // Leeds at home in yellow: the visiting keeper changes
+    return m.teams.away.id === 'sun' && colDist(m.kits.away.body, ALT_KITS.sun.body) < 90 ? GK_KIT_PURPLE : GK_KIT_PINK;
+  return GK_KIT_AWAY;
+}
 const GK_KIT = { body: '#b6f000', accent: '#7fc200', pattern: 'solid', shorts: '#22330a', socks: '#b6f000', numColor: '#14210a' };
 
 const TEAMS = [].concat(window.TEAMS_A, window.TEAMS_B, window.TEAMS_C, window.TEAMS_D)
@@ -1294,7 +1364,7 @@ class Match {
       lu.ids.forEach((id, i) => {
         const info = team.byId[id];
         const f = i === 0 ? ['G', 0.04, 0.5] : FORMATIONS[lu.formation][i - 1];
-        const p = { side, slot: i, role: f[0], fd: f[1], fw: f[2], info, kit: i === 0 ? GK_KIT : this.kits[side], x: 0, y: 0, vx: 0, vy: 0, fx: this.dir[side], fy: 0, step: 0, stun: 0, noPick: 0, tackleCD: 0, think: rnd(0.1, 0.5), slide: 0, runT: null, headCD: 0, hold: 0 };
+        const p = { side, slot: i, role: f[0], fd: f[1], fw: f[2], info, kit: i === 0 ? gkKitFor(side, this) : this.kits[side], x: 0, y: 0, vx: 0, vy: 0, fx: this.dir[side], fy: 0, step: 0, stun: 0, noPick: 0, tackleCD: 0, think: rnd(0.1, 0.5), slide: 0, runT: null, headCD: 0, hold: 0 };
         this.players.push(p);
       });
     });
@@ -2232,7 +2302,7 @@ Object.assign(Match.prototype, {
 /* ---- 8-bit menu theme: chiptune anthem + crowd, stomp-clap chant, whistle and ball-in-net thwump ---- */
 const Music = {
   playing: false, master: null, crowd: null, timer: null, next: 0, slot: 0, bpm: 150, pulses: {},
-  MENU: ['s-title', 's-teams', 's-kits', 's-lineup'],
+  MENU: ['s-title', 's-teams', 's-kits', 's-lineup', 's-friend', 's-szstart', 's-season'],
   hz(m) { return 440 * Math.pow(2, (m - 69) / 12); },
   pulse(d) {
     const c = Snd.ctx; if (this.pulses[d]) return this.pulses[d];
@@ -2799,7 +2869,7 @@ function drawDugouts(g, m, t, rep) {
       if (m.subAnim && m.subAnim.side === side && m.subAnim.k === k) return;
       if (celOn(m, rep) && m.cel && m.cel.type === 'shirt' && m.cel.sc.side === side && m.cel.age > 0.3 + k * 0.08) return;
       const jump = scored ? Math.abs(Math.sin(t * 9 + k * 1.3)) * 9 : 0;
-      drawPlayer(g, x1 + 30 + k * 45, 722 - jump, { kit: inf.pos === 'GK' ? GK_KIT : kit, skin: inf.skin, hair: inf.hair, style: inf.style, facial: inf.facial, beard: inf.beard, face: 0, step: 0, s: 0.58 });
+      drawPlayer(g, x1 + 30 + k * 45, 722 - jump, { kit: inf.pos === 'GK' ? gkKitFor(side, m) : kit, skin: inf.skin, hair: inf.hair, style: inf.style, facial: inf.facial, beard: inf.beard, face: 0, step: 0, s: 0.58 });
     });
     g.fillStyle = '#2a3558'; g.fillRect(x1 + 8, 716, W - 16, 11); g.fillStyle = '#3d4d7e'; g.fillRect(x1 + 8, 716, W - 16, 2);
     g.fillStyle = 'rgba(170,205,235,.30)'; g.fillRect(x1 - 6, ty, W + 12, 14); g.strokeStyle = 'rgba(220,240,255,.65)'; g.lineWidth = 1.5; g.strokeRect(x1 - 6, ty, W + 12, 14);
@@ -2864,7 +2934,7 @@ function drawActors(g, m, t, rep) {
   items.sort((a, c) => a.y - c.y);
   for (const it of items) {
     if (it.runner) { const r = it.runner, i = r.inf, sc = 0.58 + 0.54 * Math.min(1, r.u * 4), arr = r.u >= 1;
-      drawPlayer(g, r.x, r.y - (arr ? Math.abs(Math.sin(t * 9 + r.k * 1.3)) * 12 : 0), { kit: i.pos === 'GK' ? GK_KIT : r.kit, skin: i.skin, hair: i.hair, style: i.style, facial: i.facial, beard: i.beard, num: i.num, face: arr ? -SH.ix : r.fx, step: t * 3.2, run: r.u > 0 && !arr ? 1 : 0, arms: arr ? 2 : (r.u > 0 ? 1 : 0), t, s: sc }); continue; }
+      drawPlayer(g, r.x, r.y - (arr ? Math.abs(Math.sin(t * 9 + r.k * 1.3)) * 12 : 0), { kit: i.pos === 'GK' ? gkKitFor(SH.sc.side, m) : r.kit, skin: i.skin, hair: i.hair, style: i.style, facial: i.facial, beard: i.beard, num: i.num, face: arr ? -SH.ix : r.fx, step: t * 3.2, run: r.u > 0 && !arr ? 1 : 0, arms: arr ? 2 : (r.u > 0 ? 1 : 0), t, s: sc }); continue; }
     if (it.ball) { if (!(!rep && m.ball.owner && m.ball.owner.role === 'G')) drawBall(g, m.ball, t); continue; }
     if (it.off) { drawOfficial(g, it.off, it.kind, t, rep ? null : m.subAnim); continue; }
     if (it.sp) {
@@ -2987,12 +3057,14 @@ function bigText(g, txt, x, y, size) {
 
 /* ---- app state ---- */
 const App = { home: null, away: null, lineup: null, slot: 1, opts: { minutes: 4, diff: 1, pace: 0.75 }, match: null, paused: false, raf: 0, last: 0, t: 0, over: false };
-const SCREENS = ['s-title', 's-friend', 's-teams', 's-kits', 's-lineup', 's-match'];
+const SCREENS = ['s-title', 's-friend', 's-szstart', 's-season', 's-teams', 's-kits', 's-lineup', 's-match'];
 function placeMute(id) {
   if (id !== 's-match') AudioDir.off();
   const mb = $('b-mute'); if (!mb) return;
   mb.hidden = id === 's-match'; mb.classList.remove('fixed');
   if (id === 's-friend') $('b-backf').parentNode.insertBefore(mb, $('b-backf'));
+  else if (id === 's-season') $('b-szmenu').parentNode.insertBefore(mb, $('b-szmenu'));
+  else if (id === 's-szstart') $('b-szback0').parentNode.insertBefore(mb, $('b-szback0'));
   else if (id === 's-teams') $('b-back1').parentNode.insertBefore(mb, $('b-back1'));
   else if (id === 's-kits') $('b-backk').parentNode.insertBefore(mb, $('b-backk'));
   else if (id === 's-lineup') $('b-kick').parentNode.appendChild(mb);
@@ -3084,7 +3156,8 @@ function slotKit(i, p) { return (i === 0 || (p && p.pos === 'GK' && i === 0)) ? 
 function renderLineup() { const k = focusKey(); renderLineup0(); restoreFocus(k); }
 function renderLineup0() {
   const t = App.home, lu = App.lineup;
-  $('lu-title').textContent = t.name + ' lineup';
+  $('b-szsim2').hidden = !App.sz || !!App.szdef; if (!App.mp) $('b-kick').textContent = App.szdef ? 'Save default lineup' : 'Kick off';
+  $('lu-title').textContent = t.name + (App.szdef ? ' default lineup' : App.sz && SZ.S ? ' lineup · matchday ' + (SZ.S.week + 1) : ' lineup');
   const vs = $('lu-vs'); vs.innerHTML = '';
   vs.appendChild(iconCanvas(App.kits.home, 68));
   if (App.mp) { const s2 = document.createElement('span'); s2.textContent = 'Friend match'; vs.appendChild(s2); }
@@ -3175,7 +3248,7 @@ function cardBottom(m) { let n = 0; ['home', 'away'].forEach(s => { n = Math.max
 function setOverlay(html, under) { const o = $('overlay'); o.classList.toggle('under', !!under); if (under && App.match) o.style.setProperty('--ut', ((cardBottom(App.match) + 14) / 720 * 100) + '%'); if (!html) { o.hidden = true; o.innerHTML = ''; return; } const fk = o.contains(document.activeElement) ? focusKey() : null; o.innerHTML = html; o.hidden = false; if (fk) restoreFocus(fk); else { const f = o.querySelector('button:not([disabled])'); if (f) f.focus({ preventScroll: true }); } }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function pauseOverlay(ht, panel) {
-  if (ht && !panel) { App.overlayHT = true; setOverlay('<div class="card stackcard"><button class="btn" data-act="subs">Substitutions</button><button class="btn" data-act="resume">Continue</button><button class="btn ghost" data-act="menu">Quit match</button></div>', true); return; }
+  if (ht && !panel) { App.overlayHT = true; setOverlay('<div class="card stackcard"><button class="btn" data-act="subs">Substitutions</button><button class="btn" data-act="resume">Continue</button>' + (App.sz ? '<button class="btn ghost" data-act="simend">Sim to end</button>' : '') + '<button class="btn ghost" data-act="menu">Quit match</button></div>', true); return; }
   const m = App.match, S = App.subSel || (App.subSel = { out: null, inn: null });
   App.overlayHT = !!ht;
   const left = 3 - m.subCount('home');
@@ -3195,10 +3268,11 @@ function pauseOverlay(ht, panel) {
     '<div class="subcols"><div><div class="mute">ON THE PITCH</div>' + pl + '</div><div><div class="mute">BENCH</div>' + bn + '</div></div>' +
     (pe ? '<div class="pends">' + pe + '</div>' : '') +
     '<div class="row"><button class="btn" data-act="domsub"' + (can ? '' : ' disabled') + '>Make substitution</button></div>' +
-    '<div class="row">' + (ht ? '<button class="btn ghost" data-act="back">Back</button>' : '') + '<button class="btn" data-act="resume">' + (ht ? 'Continue' : 'Resume') + '</button><button class="btn ghost" data-act="menu">Quit match</button></div></div>', ht);
+    '<div class="row">' + (ht ? '<button class="btn ghost" data-act="back">Back</button>' : '') + '<button class="btn" data-act="resume">' + (ht ? 'Continue' : 'Resume') + '</button>' + (App.sz ? '<button class="btn ghost" data-act="simend">Sim to end</button>' : '') + '<button class="btn ghost" data-act="menu">Quit match</button></div></div>', ht);
 }
 function resultOverlay(m) {
   if (App.mp) { setOverlay('<div class="card stackcard"><button class="btn" data-act="menu">Main menu</button></div>', true); return; }
+  if (App.sz) { SZ.record(m); const w = m.score.home > m.score.away ? 'Win' : m.score.home < m.score.away ? 'Defeat' : 'Draw'; setOverlay('<div class="card stackcard"><button class="btn" data-act="szdone">Continue (' + w + ')</button></div>', true); return; }
   setOverlay('<div class="card stackcard"><button class="btn" data-act="rematch">Rematch</button><button class="btn ghost" data-act="lineup">Change lineups</button><button class="btn ghost" data-act="menu">Main menu</button></div>', true);
 }
 function updateHUD(m) {
@@ -3457,7 +3531,7 @@ function focusRoster() {
 }
 function focusDefault(id) {
   const q = s => document.querySelector(s);
-  const n = id === 's-title' ? $('b-play') : id === 's-friend' ? ($('f-choose').hidden ? ($('f-join').hidden ? $('b-backf') : $('f-in')) : $('b-host')) : id === 's-teams' ? (q('#t-home .tile.sel') || q('#t-home .tile')) : id === 's-kits' ? (q('#k-home .kitcard.sel') || q('#k-home .kitcard')) : id === 's-lineup' ? (q('#pitchBox .slot.sel') || q('#pitchBox .slot')) : null;
+  const n = id === 's-title' ? $('b-play') : id === 's-friend' ? ($('f-choose').hidden ? ($('f-join').hidden ? $('b-backf') : $('f-in')) : $('b-host')) : id === 's-szstart' ? (q('#sz-tiles .tile.sel') || q('#sz-tiles .tile')) : id === 's-season' ? ($('b-szplay').disabled ? q('#sz-tabs .szt.on') : $('b-szplay')) : id === 's-teams' ? (q('#t-home .tile.sel') || q('#t-home .tile')) : id === 's-kits' ? (q('#k-home .kitcard.sel') || q('#k-home .kitcard')) : id === 's-lineup' ? (q('#pitchBox .slot.sel') || q('#pitchBox .slot')) : null;
   if (n && !n.disabled) n.focus({ preventScroll: true });
 }
 function menuScope() {
@@ -3488,13 +3562,13 @@ window.addEventListener('keydown', e => {
   if (e.ctrlKey || e.metaKey || e.altKey) return;
   const scope = menuScope(); if (!scope) return;
   const k = e.code, a = document.activeElement, dirs = { KeyW: 'U', KeyA: 'L', KeyS: 'D', KeyD: 'R' };
-  if (a && a.tagName === 'INPUT') { if (k === 'Enter') { e.preventDefault(); $('b-go').click(); } else if (k === 'Escape') { e.preventDefault(); $('b-backf').click(); } return; } // typing a join code
+  if (a && a.tagName === 'INPUT') { if (a.id === 'f-in') { if (k === 'Enter') { e.preventDefault(); $('b-go').click(); } else if (k === 'Escape') { e.preventDefault(); $('b-backf').click(); } return; } if (k === 'Escape' || k === 'Enter') { e.preventDefault(); a.blur(); } return; } // typing in a search box
   if (k === 'Enter') {
     if (e.repeat) { e.preventDefault(); return; }
     if (!a || a === document.body || !scope.contains(a) && a !== $('b-mute')) { const f = menuItems(scope)[0]; if (f) { f.focus(); e.preventDefault(); } }
     return; // a focused button clicks itself on Enter
   }
-  if (k === 'Escape' && $('s-match').hidden) { const bk = ['b-back1', 'b-backk', 'b-back2', 'b-backf'].map($).find(b => b.offsetParent !== null); if (bk) { e.preventDefault(); bk.click(); } return; }
+  if (k === 'Escape' && $('s-match').hidden) { const bk = ['b-back1', 'b-backk', 'b-back2', 'b-backf', 'b-szback0', 'b-szmenu'].map($).find(b => b.offsetParent !== null); if (bk) { e.preventDefault(); bk.click(); } return; }
   const d = dirs[k]; if (!d) return;
   if (a && a.tagName === 'SELECT' && (d === 'L' || d === 'R')) { // option boxes: A / D change the value
     e.preventDefault(); const i = Math.max(0, Math.min(a.options.length - 1, a.selectedIndex + (d === 'R' ? 1 : -1)));
@@ -3570,19 +3644,19 @@ function updateTouch() {
 $('b-play').onclick = () => { Snd.init(); show('s-teams'); };
 $('b-mute').onclick = () => { unlockAudio(); toggleMute(); };
 $('b-back1').onclick = () => { if (App.mp) MP.leave('s-friend'); else show('s-title'); };
-$('b-back2').onclick = () => show('s-kits');
-$('b-backk').onclick = () => show('s-teams');
 $('b-friend').onclick = () => { Snd.init(); $('f-choose').hidden = false; $('f-host').hidden = true; $('f-join').hidden = true; $('f-note').textContent = 'Both players need to be online. One hosts and shares the code; the other joins with it.'; show('s-friend'); };
 $('b-host').onclick = () => { $('f-choose').hidden = true; $('f-host').hidden = false; MP.hostGame(); };
 $('b-join').onclick = () => { $('f-choose').hidden = true; $('f-join').hidden = false; $('f-in').value = ''; $('f-js').textContent = ''; $('f-in').focus(); };
 $('b-go').onclick = () => MP.joinGame($('f-in').value);
 $('b-backf').onclick = () => { if (!$('f-choose').hidden) { show('s-title'); return; } mpClose(); $('f-choose').hidden = false; $('f-host').hidden = true; $('f-join').hidden = true; focusDefault('s-friend'); };
+$('b-back2').onclick = () => { App.szdef = false; if (App.sz) SZ.hub(); else show('s-kits'); };
+$('b-backk').onclick = () => show('s-teams');
 $('b-nextk').onclick = openLineup;
 $('b-randh').onclick = () => { App.home = randomOther(App.home || null, App.away || null); refreshTiles(); };
 $('b-rand').onclick = () => { App.away = randomOther(App.away || null, App.home || null); refreshTiles(); };
 $('b-next').onclick = () => { if (App.home && (App.away || App.mp)) openKits(); };
 $('b-auto').onclick = () => { App.lineup = autoLineup(App.home); App.bslot = null; renderLineup(); };
-$('b-kick').onclick = () => { Snd.init(); if (App.mp) MP.localReady(); else startMatch(); };
+$('b-kick').onclick = () => { Snd.init(); if (App.mp) { MP.localReady(); return; } if (App.szdef) { SZ.saveLineup(); App.szdef = false; SZ.tab = 'lineup'; SZ.hub(); SZ.flash('Default lineup saved.'); return; } startMatch(); };
 $('b-quit').onclick = () => { if (App.mp) { MP.pauseKey(); return; } if (App.match && App.match.state !== 'fulltime') { App.paused = true; App.subSel = { out: null, inn: null }; pauseOverlay(App.match.state === 'halftime'); } };
 $('overlay').addEventListener('click', e => {
   const a = e.target.closest('[data-act]'); if (!a) return;
@@ -3597,7 +3671,9 @@ $('overlay').addEventListener('click', e => {
   else if (act === 'resume') { App.paused = false; setOverlay(null); $('cv').focus({ preventScroll: true }); }
   else if (act === 'rematch') startMatch(true);
   else if (act === 'lineup') { App.match = null; show('s-lineup'); renderLineup(); }
-  else if (act === 'menu') { App.match = null; setOverlay(null); show('s-title'); }
+  else if (act === 'menu') { App.match = null; setOverlay(null); if (App.sz) SZ.hub(); else show('s-title'); }
+  else if (act === 'szdone') SZ.hub();
+  else if (act === 'simend') SZ.simEnd();
 });
 $('cv').addEventListener('mousedown', () => { $('cv').focus({ preventScroll: true }); if (App.intro) endIntro(); else if (App.rep) endReplay(App.match); });
 
@@ -3605,6 +3681,618 @@ App.home = null; App.away = null;
 buildTiles(); refreshTiles();
 window.__app = App; window.__Match = Match;
 focusDefault('s-title'); App.last = performance.now(); requestAnimationFrame(frame);
+
+/* ====================================================================
+   SEASON MODE - manage a club through a 38-game Premier League season.
+   You play your own matches on the pitch; the other nine matches each
+   matchday are simulated from the squads' ratings. Budget, two transfer
+   windows (summer, and January), league table, top scorers, board
+   objectives and prize money. Progress is saved in the browser.
+   ==================================================================== */
+const SZ_KEY = 'premier-fives-season-v1';
+const SZ_MINP = { GK: 2, DF: 4, MF: 4, FW: 3 }, SZ_MIN = 18, SZ_MAX = 30;
+const SZ_WIN2 = [19, 22]; // the January window is open while 19-22 matchdays have been played (closes after matchday 23)
+
+/* ---- squads: remember the original rosters so a career can be rebuilt from its transfer list ---- */
+const SZ_ORIG = TEAMS.map(t => ({ t, list: t.players.map(p => ({ p, num: p.num, id: p.id })) }));
+function szResetRosters() {
+  SZ_ORIG.forEach(o => {
+    o.t.players = o.list.map(x => { x.p.num = x.num; x.p.id = x.id; x.p.team = o.t.id; return x.p; });
+    o.t.byId = {}; o.t.players.forEach(p => { o.t.byId[p.id] = p; });
+  });
+}
+function szFreeNum(t, want, pos) {
+  const used = new Set(t.players.map(p => p.num));
+  if (want && !used.has(want)) return want;
+  const pref = pos === 'GK' ? [1, 13, 12, 31, 21, 25] : [];
+  for (const n of pref) if (!used.has(n)) return n;
+  for (let n = 2; n < 100; n++) if (!used.has(n)) return n;
+  return 99;
+}
+function szMove(pid, fromId, toId, num) { // move one player between clubs, keeping ids and shirt numbers consistent
+  const f = TEAM_BY_ID[fromId], t = TEAM_BY_ID[toId], p = f.byId[pid]; if (!p) return null;
+  f.players = f.players.filter(x => x !== p); delete f.byId[pid];
+  p.num = num || szFreeNum(t, p.num, p.pos); p.id = t.id + p.num; p.team = t.id;
+  t.players.push(p); t.byId[p.id] = p;
+  return p;
+}
+
+
+/* ---- ages, potential, progression, academy ---- */
+function szHash(str) { let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function szDerive(o) { // the same rating-to-skills formulas the base game uses
+  const e = 76 + (o.ovr - 76) * 0.72;
+  o.speed = (172 + (e - 60) * 1.3 + (o.pos === 'FW' ? 8 : o.pos === 'DF' ? -4 : 0)) * 0.84;
+  o.passS = e + (o.pos === 'MF' ? 4 : 0); o.shotS = e + (o.pos === 'FW' ? 6 : o.pos === 'MF' ? 0 : -9);
+  o.tackS = e + (o.pos === 'DF' ? 6 : o.pos === 'MF' ? 1 : -8); o.dribS = e + (o.pos === 'FW' ? 3 : 0); o.gkS = o.pos === 'GK' ? e + 3 : 40;
+  return o;
+}
+const szSetOvr = (p, v) => { p.ovr = Math.max(35, Math.min(97, Math.round(v))); szDerive(p); };
+/* real ages, keyed by club id then original shirt number (as of the start of season 1). Clubs not listed here use estimated ages. */
+const SZ_AGES = {
+  mun: { 1: 24, 12: 36, 22: 40, 2: 27, 3: 29, 4: 27, 5: 33, 6: 28, 13: 22, 15: 21, 23: 31, 26: 20, 7: 27, 8: 32, 17: 22, 18: 29, 20: 22, 25: 25, 37: 21, 9: 29, 10: 27, 11: 25, 16: 24, 19: 27, 30: 23, 31: 19 },
+  tot: { 31: 23, 39: 37, 40: 27, 3: 32, 4: 29, 5: 29, 6: 26, 13: 24, 23: 27, 33: 33, 37: 25, 7: 23, 8: 26, 10: 30, 14: 20, 15: 20, 16: 26, 18: 22, 20: 26, 21: 26, 27: 25, 30: 29, 9: 29, 11: 21, 17: 22, 19: 29, 22: 27, 28: 22 },
+  bha: {"1":24,"3":23,"4":27,"5":35,"7":29,"8":21,"9":20,"10":24,"11":22,"12":25,"13":35,"14":21,"15":22,"19":19,"20":26,"21":29,"23":36,"24":27,"25":23,"26":23,"27":27,"28":22,"29":25,"30":28,"33":26,"35":21,"36":19,"38":26,"39":25,"44":19},
+  che: { 1: 34, 28: 23, 39: 21, 2: 21, 3: 25, 5: 26, 6: 23, 21: 20, 24: 26, 27: 23, 29: 28, 34: 20, 4: 22, 10: 24, 14: 36, 17: 24, 23: 19, 25: 25, 45: 22, 7: 26, 9: 25, 11: 22, 18: 36, 22: 23, 41: 19 },
+  liv: { 1: 34, 25: 26, 28: 29, 2: 29, 4: 35, 5: 21, 6: 23, 12: 23, 15: 19, 21: 30, 30: 25, 33: 27, 3: 33, 7: 23, 8: 26, 10: 27, 38: 24, 42: 19, 9: 27, 14: 29, 18: 27, 22: 24, 23: 23, 29: 24, 73: 18 },
+  ars: { 1: 31, 13: 32, 30: 26, 2: 25, 3: 22, 4: 29, 5: 24, 6: 28, 12: 25, 15: 29, 33: 24, 49: 20, 8: 27, 10: 28, 23: 30, 36: 27, 39: 29, 41: 27, 7: 25, 14: 28, 17: 24, 20: 24, 29: 27 },
+  mci: { 1: 27, 13: 34, 28: 34, 3: 29, 6: 26, 21: 25, 22: 20, 24: 24, 33: 21, 45: 22, 82: 22, 5: 24, 8: 32, 10: 23, 17: 25, 27: 28, 32: 19, 47: 26, 7: 26, 9: 26, 11: 24, 37: 22, 42: 26 },
+  cry: { 1: 29, 31: 32, 44: 33, 3: 27, 4: 23, 5: 28, 6: 20, 17: 28, 21: 18, 25: 22, 26: 26, 30: 27, 33: 29, 7: 28, 8: 32, 10: 24, 11: 27, 12: 19, 18: 30, 19: 31, 20: 22, 23: 25, 24: 22, 28: 26, 29: 25, 9: 27, 14: 29, 22: 26 }
+};
+const szRealAge = k => { const m = /^([a-z]+)(\d+)$/.exec(k || ''); return m && SZ_AGES[m[1]] ? SZ_AGES[m[1]][+m[2]] : undefined; };
+const szPotFor = (p, r) => p.age <= 27 ? Math.min(94, p.ovr + Math.round((28 - p.age) * (0.35 + 0.9 * r()) * (p.age < 22 ? 1.0 : 0.7) * Math.max(0.4, 1 - Math.max(0, p.ovr - 78) * 0.04))) : p.ovr;
+/* the data has no birth dates, so players without a real age get an estimated one (stable per player) and a hidden potential */
+function szInitOrig() {
+  TEAMS.forEach(t => t.players.forEach(p => {
+    if (p.k) return; p.k = p.id;
+    const r = szRng(szHash(p.name + '|' + p.id)), u = (r() + r() + r()) / 3;
+    const real = szRealAge(p.k); p.real = real !== undefined;
+    p.age = real !== undefined ? real : Math.max(18, Math.min(37, Math.round(26.5 + (u - 0.5) * 24 + (p.ovr - 77) * 0.12 + (p.pos === 'GK' ? 1.5 : 0))));
+    p.pot = szPotFor(p, r);
+  }));
+}
+szInitOrig();
+const szCompact = p => ({ k: p.k, n: p.name, u: p.num, p: p.pos, o: p.ovr, s: p.skin, h: p.hair, t: p.style, f: p.facial, b: p.beard || null, a: p.age, pt: p.pot });
+function szMkPlayer(d, teamId) {
+  const o = { name: d.n, num: d.u, pos: d.p, ovr: d.o, skin: d.s, hair: d.h, style: d.t, facial: d.f, beard: d.b || undefined, team: teamId, age: d.a, pot: d.pt, k: d.k };
+  o.id = teamId + o.num; return szDerive(o);
+}
+function szSerialize(S) { S.rost = {}; TEAMS.forEach(t => { S.rost[t.id] = t.players.map(szCompact); }); }
+function szRebuild(S) { TEAMS.forEach(t => { const L = S.rost[t.id]; if (!L) return; t.players = L.map(d => szMkPlayer(d, t.id)); t.byId = {}; t.players.forEach(p => { t.byId[p.id] = p; }); }); }
+
+const SZ_SURN = {
+  L: ['Harris', 'Walker', 'Fletcher', 'Whitlock', 'Marsh', 'Bennett', 'Doyle', 'Murphy', 'Brannigan', 'Novak', 'Brandt', 'Lindqvist', 'Moretti', 'Ferreira', 'Garcia', 'Torres', 'Navarro', 'Dubois', 'Laurent', 'Janssen', 'De Groot', 'Petrov', 'Kowalski', 'Halvorsen', 'Eriksen', 'Hartmann', 'Schulz', 'Weber', 'Rossi', 'Conti', 'Bianchi', 'Oliveira', 'Fraser', 'Gallagher', 'Pearson', 'Holloway', 'Ashworth', 'Thornton', 'Gibbs', 'Hammond', 'Lowry', 'Sutton', 'Pritchard', 'Quinn', 'Brennan', 'Vukovic', 'Horvat', 'Stojanovic', 'Mihailov', 'Dunmore', 'Cartwright', 'Heaton', 'Rowley', 'Ellison', 'Barlow'],
+  M: ['Hassan', 'Rahman', 'Khan', 'Mirza', 'Qureshi', 'Haddad', 'Nasser', 'Khalil', 'Rojas', 'Ortiz', 'Vargas', 'Delgado', 'Mendoza', 'Pereira', 'Almeida', 'Bensaid', 'Ouali', 'Chaudhry', 'Anwar', 'Sharma', 'Patel', 'Singh', 'Gill', 'Aziz', 'Habib', 'Fernandes', 'Rivera', 'Castillo', 'Cardoso', 'Ramos', 'Benali', 'Saleh', 'Mansour', 'Kapoor', 'Reyes'],
+  D: ['Adeyemi', 'Okafor', 'Mensah', 'Boateng', 'Camara', 'Traore', 'Nkosi', 'Osei', 'Owusu', 'Balogun', 'Eze', 'Sesay', 'Campbell', 'Brown', 'Williams', 'Thomas', 'Jackson', 'Bailey', 'Francis', 'Clarke', 'Reid', 'Nelson', 'Barnes', 'Lawrence', 'Grant', 'Marshall', 'Dacosta', 'Mbaye', 'Ndiaye', 'Coulibaly', 'Sanogo', 'Danso', 'Appiah', 'Addo', 'Ogunleye', 'Adewale', 'Okoro', 'Nwosu', 'Bangura', 'Conteh', 'Mwangi', 'Tshabalala', 'Kone', 'Bamidele', 'Folarin', 'Odum', 'Quartey']
+};
+function szWeighted(items, r) { let t = items.reduce((s, x) => s + x[1], 0) * r(); for (const [v, w] of items) { t -= w; if (t <= 0) return v; } return items[items.length - 1][0]; }
+/* a face that fits the skin tone: hair colour and style are picked from what makes sense for it, and a teenager only gets a goatee or goatee stubble */
+function szLook(r, age) {
+  const sk = szWeighted([[1, 34], [2, 28], [3, 16], [4, 13], [5, 9]], r);
+  let hc, ht;
+  if (sk <= 2) {
+    hc = sk === 1 ? szWeighted([[1, 22], [2, 30], [3, 22], [4, 12], [5, 14]], r) : szWeighted([[1, 32], [2, 36], [3, 22], [4, 7], [5, 3]], r);
+    ht = szWeighted([[2, 16], [11, 22], [5, 18], [6, 12], [8, 10], [12, 10], [10, 6]], r);
+  } else if (sk === 3) {
+    hc = szWeighted([[1, 62], [2, 33], [3, 5]], r);
+    ht = szWeighted([[2, 18], [11, 22], [6, 14], [5, 10], [12, 16], [8, 8], [10, 3], [4, 5], [3, 4]], r);
+  } else {
+    hc = sk === 4 ? szWeighted([[1, 92], [2, 8]], r) : 1;
+    ht = szWeighted([[2, 20], [11, 24], [3, 14], [4, 14], [7, 12], [12, 10]], r);
+  }
+  const f = age < 17 ? 1 : szWeighted([[1, 72], [6, 16], [5, 12]], r);
+  return { s: sk, hc, ht, f, bc: f > 1 ? hc : 0 };
+}
+function szProspect(S, teamId, age, r) {
+  const L = szLook(r, age), pool = L.s <= 2 ? SZ_SURN.L : L.s === 3 ? SZ_SURN.M : SZ_SURN.D, t = TEAM_BY_ID[teamId], taken = new Set(t.players.map(p => p.name).concat((S.acad[teamId] || []).map(y => y.n)));
+  let n = pool[Math.floor(r() * pool.length)]; for (let i = 0; i < 8 && taken.has(n); i++) n = pool[Math.floor(r() * pool.length)];
+  const pos = szWeighted([['GK', 10], ['DF', 30], ['MF', 32], ['FW', 28]], r), o = [38, 42, 46, 50, 54][age - 15] + Math.floor(r() * 15);
+  const pt = Math.min(93, Math.max(o + 3, 62 + Math.round(Math.pow(r(), 2.2) * 30)));
+  return Object.assign({ k: 'y' + (S.yid = (S.yid || 0) + 1), n, pos, a: age, o, pt }, L);
+}
+function szGem(S, teamId, r) { // the once-in-a-few-years academy star: 4+ star potential, any position
+  const y = szProspect(S, teamId, 15 + Math.floor(r() * 2), r); y.pt = 87 + Math.floor(r() * 8); y.o = Math.max(y.o, 54 + Math.floor(r() * 9)); y.gem = 1; return y;
+}
+function szGenInit(S) { S.gen = {}; TEAMS.forEach(t => { S.gen[t.id] = S.year + 1 + Math.floor(Math.random() * 4); }); }
+function szInitAcademy(S, teamId) { const r = Math.random, l = []; [15, 15, 16, 16, 17, 17, 18, 19].forEach(a => l.push(szProspect(S, teamId, a, r))); S.acad[teamId] = l; }
+function szProspectPlayer(y, t) { // a prospect becomes a first-team player
+  const free = []; for (let n = 56; n <= 87; n++) if (!t.players.some(p => p.num === n)) free.push(n); // academy call-ups get a random unused number from 56 to 87
+  const num = free.length ? free[Math.floor(Math.random() * free.length)] : szFreeNum(t, 0, y.pos);
+  const d = { k: y.k, n: y.n, u: num, p: y.pos, o: y.o, s: y.s, h: HAIR_COLS[y.hc - 1], t: HAIR_TYPES[y.ht - 1], f: FACIALS[y.f - 1], b: y.bc ? HAIR_COLS[y.bc - 1] : null, a: y.a, pt: y.pt };
+  const p = szMkPlayer(d, t.id); t.players.push(p); t.byId[p.id] = p; return p;
+}
+function szDelta(p, r) {
+  const a = p.age, g = p.pos === 'GK' ? 1 : 0, noise = r() * 2 - 1;
+  if (a <= 27 + g) { const gap = Math.max(0, p.pot - p.ovr), d = Math.round(gap / Math.max(1, 28 - a) + noise * 1.1); return Math.max(a <= 24 ? 0 : -1, Math.min(7, d)); } // growing towards potential
+  if (a <= 30 + g) { const x = r(); return x < 0.2 ? 1 : x < 0.75 ? 0 : -1; } // peak plateau
+  if (a <= 32 + g) { const x = r(); return x < 0.45 ? 0 : x < 0.9 ? -1 : -2; }
+  return -(1 + Math.floor((a - 33 - g) * 0.7) + (r() < 0.5 ? 1 : 0)); // decline
+}
+function szRetires(p, r) {
+  const a = p.age - (p.pos === 'GK' ? 1 : 0), pr = a < 34 ? 0 : a === 34 ? 0.08 : a === 35 ? 0.25 : a === 36 ? 0.55 : a === 37 ? 0.85 : 1;
+  return r() < pr || (a >= 34 && p.ovr < 62 && r() < 0.4);
+}
+const szStars = pt => { const s = Math.round(Math.max(1, Math.min(5, (pt - 55) / 8)) * 2) / 2; return '★'.repeat(Math.floor(s)) + (s % 1 ? '½' : ''); };
+
+/* ---- money ---- */
+const szVal = p => 1.2 * Math.exp(0.145 * (p.ovr - 60)) * (p.pos === 'GK' ? 0.7 : p.pos === 'DF' ? 1 : 1.1) * (1 + Math.max(0, (p.pot || p.ovr) - p.ovr) * 0.03) * ((p.age || 0) >= 31 ? Math.max(0.35, 1 - (p.age - 30) * 0.1) : 1);
+const szRound = v => v < 10 ? Math.round(v * 10) / 10 : Math.round(v * 2) / 2;
+const szAsk = p => szRound(szVal(p) * (p.ovr >= 85 ? 1.3 : 1.15));
+const szSellFee = p => szRound(szVal(p) * 0.85);
+const szFmt = v => '£' + (Math.round(v * 10) / 10) + 'm';
+const szOrd = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' })[n % 10] || 'th');
+function szRating(t) { const l = autoLineup(t); return l.ids.reduce((s, i) => s + t.byId[i].ovr, 0) / 5; }
+
+/* ---- random ---- */
+function szRng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+function szPoisson(l, r) { const L = Math.exp(-l); let k = 0, p = 1; do { k++; p *= r(); } while (p > L && k < 12); return k - 1; }
+function szShuffle(a, r) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+/* ---- fixtures: every club plays every other home and away ---- */
+function szFixtures(seed) {
+  const r = szRng(seed), n = 20; let arr = szShuffle(TEAMS.map(t => t.id), r); const rounds = [];
+  for (let k = 0; k < n - 1; k++) {
+    const row = [];
+    for (let i = 0; i < n / 2; i++) { let a = arr[i], b = arr[n - 1 - i]; if (i === 0 ? k % 2 === 1 : (i + k) % 2 === 1) { const x = a; a = b; b = x; } row.push([a, b]); }
+    rounds.push(row); arr = [arr[0], arr[n - 1]].concat(arr.slice(1, n - 1));
+  }
+  const first = szShuffle(rounds.map((_, i) => i), r).map(i => rounds[i]);
+  return first.concat(first.map(row => row.map(([a, b]) => [b, a])));
+}
+
+/* ---- state ---- */
+function szObjective(teamId) {
+  const rank = TEAMS.slice().sort((a, b) => szRating(b) - szRating(a)).findIndex(t => t.id === teamId) + 1;
+  if (rank <= 2) return { pos: 1, text: 'Win the Premier League' };
+  if (rank <= 4) return { pos: 4, text: 'Finish in the top 4' };
+  if (rank <= 6) return { pos: 6, text: 'Finish in the top 6' };
+  if (rank <= 10) return { pos: 10, text: 'Finish in the top half' };
+  if (rank <= 15) return { pos: 14, text: 'Finish 14th or higher' };
+  return { pos: 17, text: 'Avoid relegation (17th or higher)' };
+}
+function szBegin(S) {
+  S.seed = Math.floor(Math.random() * 1e9); S.fx = szFixtures(S.seed); S.res = []; S.sc = {}; S.week = 0; S.done = false; S.obj = szObjective(S.team);
+}
+function szNew(teamId) {
+  const rank = TEAMS.slice().sort((a, b) => szRating(b) - szRating(a)).findIndex(t => t.id === teamId) + 1;
+  const S = { v: 2, acad: {}, team: teamId, year: 1, budget: 25 + (20 - rank) * 4, moves: [], lineup: null, news: [], hist: [], opts: { minutes: 4, diff: 1, pace: 0.75, time: 'rand', weather: 'rand' } };
+  TEAMS.forEach(t => szInitAcademy(S, t.id)); szGenInit(S);
+  szBegin(S); S.news.unshift('Welcome to ' + TEAM_BY_ID[teamId].name + '. The summer transfer window is open until your first match.'); return S;
+}
+function szLoad() { try { const s = JSON.parse(localStorage.getItem(SZ_KEY)); return s && (s.v === 1 || s.v === 2) && TEAM_BY_ID[s.team] ? s : null; } catch (e) { return null; } }
+function szSave() { try { if (SZ.S) { szSerialize(SZ.S); localStorage.setItem(SZ_KEY, JSON.stringify(SZ.S)); } } catch (e) { } }
+
+/* ---- league ---- */
+function szTable(S) {
+  const T = {}; TEAMS.forEach(t => { T[t.id] = { id: t.id, P: 0, W: 0, D: 0, L: 0, GF: 0, GA: 0, Pts: 0, form: [] }; });
+  S.res.forEach((rw, w) => { if (!rw) return; rw.forEach((r, i) => {
+    if (!r) return; const [h, a] = S.fx[w][i], H = T[h], A = T[a];
+    H.P++; A.P++; H.GF += r[0]; H.GA += r[1]; A.GF += r[1]; A.GA += r[0];
+    if (r[0] > r[1]) { H.W++; A.L++; H.Pts += 3; H.form.push('W'); A.form.push('L'); }
+    else if (r[0] < r[1]) { A.W++; H.L++; A.Pts += 3; A.form.push('W'); H.form.push('L'); }
+    else { H.D++; A.D++; H.Pts++; A.Pts++; H.form.push('D'); A.form.push('D'); }
+  }); });
+  return Object.values(T).sort((a, b) => b.Pts - a.Pts || (b.GF - b.GA) - (a.GF - a.GA) || b.GF - a.GF || TEAM_BY_ID[a.id].name.localeCompare(TEAM_BY_ID[b.id].name));
+}
+function szScorer(t, r) {
+  const ps = autoLineup(t).ids.map(i => t.byId[i]), w = ps.map(p => (p.pos === 'FW' ? 5 : p.pos === 'MF' ? 2.5 : p.pos === 'DF' ? 0.8 : 0.01) * Math.pow(p.shotS / 80, 3));
+  let x = r() * w.reduce((s, v) => s + v, 0); for (let i = 0; i < ps.length; i++) { x -= w[i]; if (x <= 0) return ps[i]; } return ps[ps.length - 1];
+}
+function szGoal(S, name, teamId) { const e = S.sc[name] || (S.sc[name] = { n: name, t: teamId, g: 0 }); e.t = teamId; e.g++; }
+function szSim(S, h, a) {
+  const th = TEAM_BY_ID[h], ta = TEAM_BY_ID[a], d = szRating(th) - szRating(ta);
+  const hg = szPoisson(1.55 * Math.exp(d * 0.055), Math.random), ag = szPoisson(1.2 * Math.exp(-d * 0.055), Math.random);
+  for (let i = 0; i < hg; i++) szGoal(S, szScorer(th, Math.random).name, h);
+  for (let i = 0; i < ag; i++) szGoal(S, szScorer(ta, Math.random).name, a);
+  return [hg, ag];
+}
+
+/* ---- transfer rules ---- */
+function szCount(t, pos) { return t.players.filter(p => p.pos === pos).length; }
+function szCanLose(t, p) { return t.players.length - 1 >= SZ_MIN && szCount(t, p.pos) - 1 >= SZ_MINP[p.pos]; }
+function szWindow(S) {
+  const w = S.week;
+  if (S.done) return { open: false, text: 'Season over. The summer window opens with the new season.' };
+  if (w === 0) return { open: true, text: 'Summer window open. It closes when you play matchday 1.' };
+  if (w >= SZ_WIN2[0] && w <= SZ_WIN2[1]) return { open: true, text: 'January window open. It closes after matchday ' + (SZ_WIN2[1] + 1) + '.' };
+  if (w < SZ_WIN2[0]) return { open: false, text: 'Window closed. The January window opens after matchday ' + SZ_WIN2[0] + '.' };
+  return { open: false, text: 'Window closed. The next one opens in the summer.' };
+}
+function szBuyBlock(S, p) {
+  const my = TEAM_BY_ID[S.team], from = TEAM_BY_ID[p.team];
+  if (!szWindow(S).open) return 'The transfer window is closed';
+  if (szAsk(p) > S.budget + 1e-9) return 'You cannot afford him';
+  if (my.players.length >= SZ_MAX) return 'Your squad is full (' + SZ_MAX + ' players)';
+  if (!szCanLose(from, p)) return from.name + ' will not sell: it would leave their squad too thin';
+  return '';
+}
+function szSellBlock(S, p) {
+  const my = TEAM_BY_ID[S.team];
+  if (!szWindow(S).open) return 'The transfer window is closed';
+  if (my.players.length - 1 < SZ_MIN) return 'You need at least ' + SZ_MIN + ' players';
+  if (szCount(my, p.pos) - 1 < SZ_MINP[p.pos]) return 'You need at least ' + SZ_MINP[p.pos] + ' ' + p.pos + 's';
+  return '';
+}
+function szRepairLineup(S) {
+  const t = TEAM_BY_ID[S.team]; let L = S.lineup;
+  if (!L || !L.ids || L.ids.length !== 5 || !FORMATIONS[L.formation]) { S.lineup = autoLineup(t); return S.lineup; }
+  const used = new Set(L.ids.filter(id => t.byId[id]));
+  L.ids = L.ids.map((id, i) => {
+    if (t.byId[id]) return id;
+    const pos = i === 0 ? 'GK' : ROLE2POS[FORMATIONS[L.formation][i - 1][0]];
+    const c = t.players.filter(p => !used.has(p.id) && p.pos === pos).sort((a, b) => b.ovr - a.ovr)[0] || t.players.filter(p => !used.has(p.id)).sort((a, b) => b.ovr - a.ovr)[0];
+    used.add(c.id); return c.id;
+  });
+  const want = defaultBench(t, L.ids).length;
+  L.bench = (L.bench || []).filter((id, i, a) => t.byId[id] && !L.ids.includes(id) && a.indexOf(id) === i);
+  defaultBench(t, L.ids).forEach(id => { if (L.bench.length < want && !L.bench.includes(id)) L.bench.push(id); });
+  return L;
+}
+
+/* ====================================================================
+   the season screens
+   ==================================================================== */
+const SZ = {
+  S: null, tab: 'overview', md: null, arm: null, flashT: 0,
+  f: { pos: '', club: '', q: '', sort: 'ovr' },
+  pick: null,
+
+  peek() { return szLoad(); },
+  refreshTitle() {
+    const s = szLoad(), b = $('b-szc'); if (!b) return;
+    b.hidden = !s; if (s) b.textContent = 'Continue: ' + TEAM_BY_ID[s.team].short + ' · ' + (s.done ? 'season ' + s.year + ' done' : 'matchday ' + (s.week + 1));
+  },
+
+  /* ----- club choice ----- */
+  openStart() {
+    SZ.pick = null; const box = $('sz-tiles'); box.innerHTML = '';
+    const rate = TEAMS.slice().sort((a, b) => szRating(b) - szRating(a)); const rk = {}; rate.forEach((t, i) => { rk[t.id] = i + 1; });
+    TEAMS.forEach(t => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'tile sztile'; b.dataset.id = t.id;
+      const pr = document.createElement('div'); pr.className = 'pair'; pr.appendChild(iconCanvas(t.kit, 92, 27, '#2a3560')); b.appendChild(pr);
+      const n = document.createElement('b'); n.textContent = t.name; b.appendChild(n);
+      const s = document.createElement('span'); s.className = 'mute'; s.textContent = 'Squad ' + szRating(t).toFixed(1) + ' · ' + szFmt(25 + (20 - rk[t.id]) * 4); b.appendChild(s);
+      b.onclick = e => { SZ.pick = t.id; SZ.renderStart(); if (e.detail === 0) $('b-szgo').focus(); };
+      box.appendChild(b);
+    });
+    $('sz-warn').textContent = szLoad() ? 'Starting a new season replaces your saved one.' : '';
+    SZ.renderStart(); show('s-szstart');
+  },
+  renderStart() {
+    document.querySelectorAll('#sz-tiles .tile').forEach(b => b.classList.toggle('sel', b.dataset.id === SZ.pick));
+    $('b-szgo').disabled = !SZ.pick;
+    const info = $('sz-info'); if (!SZ.pick) { info.innerHTML = '<p class="mute">Pick the club you want to manage. Bigger clubs have stronger squads and more money, but the board expects more.</p>'; return; }
+    const t = TEAM_BY_ID[SZ.pick], o = szObjective(t.id), top = t.players.slice().sort((a, b) => b.ovr - a.ovr).slice(0, 5);
+    info.innerHTML = '<h3>' + esc(t.name) + '</h3><p>Board objective: <b>' + esc(o.text) + '</b></p><p>Starting budget: <b>' + szFmt(25 + (20 - (TEAMS.slice().sort((a, b) => szRating(b) - szRating(a)).findIndex(x => x.id === t.id) + 1)) * 4) + '</b> · Squad of ' + t.players.length + '</p>' +
+      '<p class="mute">Key players: ' + top.map(p => esc(p.name) + ' ' + p.ovr).join(', ') + '</p>';
+  },
+  start() { if (!SZ.pick) return; SZ.enter(szNew(SZ.pick), true); },
+
+  /* ----- entering / leaving ----- */
+  enter(S, fresh) {
+    szResetRosters();
+    if (!S.rost) { (S.moves || []).forEach(m => szMove(m.pid, m.from, m.to, m.num)); szSerialize(S); S.moves = []; } // new career, or a save from before ages existed
+    if (!S.acad) { S.acad = {}; TEAMS.forEach(t => szInitAcademy(S, t.id)); }
+    if (!S.gen) szGenInit(S);
+    S.v = 2; szRebuild(S);
+    const done = S.ages || (S.ages = []), todo = Object.keys(SZ_AGES).filter(c => !done.includes(c));
+    if (todo.length) { // a save made before these clubs' real ages were known: swap them in (ageing them to match the season reached)
+      const r = Math.random; TEAMS.forEach(t => t.players.forEach(p => { const m = /^([a-z]+)\d+$/.exec(p.k || ''), a = m && todo.includes(m[1]) ? szRealAge(p.k) : undefined; if (a !== undefined) { p.age = a + (S.year - 1); p.pot = p.age <= 27 ? Math.max(p.ovr, szPotFor(p, r)) : p.ovr; } }));
+      S.ages = done.concat(todo); }
+    SZ.S = S; App.sz = true; SZ.tab = 'overview'; SZ.md = null; SZ.arm = null;
+    Object.assign(SZ.f, { pos: '', club: '', q: '', sort: 'ovr' });
+    szRepairLineup(S); szSave(); SZ.hub();
+  },
+  exit() { SZ.S = null; App.sz = false; App.match = null; szResetRosters(); setOverlay(null); SZ.refreshTitle(); show('s-title'); },
+  hub() { App.match = null; setOverlay(null); App.paused = false; const fl = $('sz-flash'); if (fl) fl.hidden = true; show('s-season'); SZ.render(); },
+
+  /* ----- playing a matchday ----- */
+  setup() {
+    const S = SZ.S; if (!S || S.done) return false;
+    const w = S.week, fx = S.fx[w].find(x => x.includes(S.team)), opp = TEAM_BY_ID[fx[0] === S.team ? fx[1] : fx[0]], me = TEAM_BY_ID[S.team];
+    szRepairLineup(S);
+    App.home = me; App.away = opp; App.opts = Object.assign({}, S.opts); App.kits = { home: me.kit, away: awayKitFor(me, opp) };
+    App.lineup = JSON.parse(JSON.stringify(S.lineup)); App.slot = 1; App.bslot = null; App.szdef = false; return true;
+  },
+  editDefault() { if (!SZ.setup()) return; App.szdef = true; show('s-lineup'); renderLineup(); focusDefault('s-lineup'); },
+  hLineup(S) {
+    const t = TEAM_BY_ID[S.team], L = S.lineup, rows = ids => ids.map(id => t.byId[id]).filter(Boolean).map(p => '<div class="szr f3"><span class="n">#' + p.num + '</span><span class="nm">' + esc(p.name) + '</span><span><span class="ps ' + p.pos + '">' + p.pos + '</span> <b class="ov">' + p.ovr + '</b></span></div>').join('');
+    return '<p class="hint">This is your default lineup. Every matchday starts from it. You can still change the starters and bench on the lineup screen before kick-off, but those changes only apply to that match.</p>' +
+      '<p><button type="button" class="btn" data-act="edlineup">Edit default lineup</button> <span class="mute">Formation ' + esc(L.formation) + '</span></p>' +
+      '<div class="szlist"><h3>Starting five</h3>' + rows(L.ids) + '<h3>Bench</h3>' + (rows(L.bench || []) || '<p class="mute">No bench.</p>') + '</div>';
+  },
+  play() { if (!SZ.setup()) return; show('s-lineup'); renderLineup(); focusDefault('s-lineup'); },
+  /* play the whole match instantly with the real game engine, both sides run by the CPU */
+  runFast(m) { let n = 0; m.human = null; m.hum.home = m.hum.away = false; while (m.state !== 'fulltime' && n++ < 400000) { m.step(1 / 30); m.sfx.length = 0; } return m.state === 'fulltime'; },
+  simulate(fromLineup) {
+    const S = SZ.S; if (!SZ.setup()) return;
+    const m = new Match({ home: App.home, away: App.away, homeLU: JSON.parse(JSON.stringify(fromLineup && App.lineup ? App.lineup : S.lineup)), awayLU: autoLineup(App.away), minutes: App.opts.minutes, diff: App.opts.diff, pace: App.opts.pace, kits: App.kits, human: 'none' });
+    let ok = false; try { ok = SZ.runFast(m); } catch (e) { ok = false; }
+    if (!ok) { const d = szRating(App.home) - szRating(App.away); m.score = { home: szPoisson(1.5 * Math.exp(d * 0.055), Math.random), away: szPoisson(1.2 * Math.exp(-d * 0.055), Math.random) }; m.events = []; }
+    SZ.record(m); SZ.hub();
+    SZ.flash('Simulated: ' + App.home.name + ' ' + m.score.home + ' - ' + m.score.away + ' ' + App.away.name + '.', m.score.home > m.score.away ? 'win' : m.score.home < m.score.away ? 'loss' : 'draw');
+  },
+  /* mid-match: let the CPU finish the game from here */
+  simEnd() {
+    const m = App.match; if (!m) return; App.paused = false; App.intro = null; App.rep = null; setOverlay(null);
+    try { SZ.runFast(m); } catch (e) { m.state = 'fulltime'; }
+    App.over = true; resultOverlay(m);
+  },
+  saveLineup() { if (SZ.S && App.lineup) { SZ.S.lineup = JSON.parse(JSON.stringify(App.lineup)); szSave(); } },
+  record(m) { // called once when your match ends
+    const S = SZ.S; if (!S || S.done) return null;
+    const w = S.week; if (S.res[w]) return S.res[w].mine;
+    const row = S.fx[w], ui = row.findIndex(x => x.includes(S.team)), [h, a] = row[ui], isHome = h === S.team;
+    const my = TEAM_BY_ID[S.team], opp = TEAM_BY_ID[isHome ? a : h];
+    const mg = m.score.home, og = m.score.away;
+    const res = row.map(() => null); res[ui] = isHome ? [mg, og] : [og, mg];
+    m.events.forEach(e => { if (e.og || !e.name) return; szGoal(S, e.name, e.side === 'home' ? my.id : opp.id); });
+    row.forEach(([x, y], i) => { if (i !== ui) res[i] = szSim(S, x, y); });
+    res.mine = [mg, og]; S.res[w] = res;
+    const outcome = mg > og ? 'Won' : mg < og ? 'Lost' : 'Drew';
+    const inc = (isHome ? 1.2 : 0) + (mg > og ? 0.8 : mg === og ? 0.3 : 0); S.budget = Math.round((S.budget + inc) * 10) / 10;
+    S.news.unshift('MD' + (w + 1) + ': ' + outcome + ' ' + mg + '-' + og + ' ' + (isHome ? 'vs' : 'at') + ' ' + opp.name + (inc ? ' (+' + szFmt(inc) + ' matchday income)' : ''));
+    S.week++;
+    if (S.week >= 38) SZ.finishSeason();
+    if (S.news.length > 40) S.news.length = 40;
+    S.res = S.res.map(r => r ? Array.from(r) : r); // drop the helper field before saving
+    szSave(); return [mg, og];
+  },
+  finishSeason() {
+    const S = SZ.S, tb = szTable(S), pos = tb.findIndex(r => r.id === S.team) + 1, row = tb[pos - 1], met = pos <= S.obj.pos;
+    const prize = Math.round((45 - (pos - 1) * 2.2) * 10) / 10, bonus = met ? 10 : 0;
+    S.budget = Math.round((S.budget + prize + bonus) * 10) / 10; S.done = true;
+    S.hist.push({ year: S.year, pos, pts: row.Pts, champ: tb[0].id, prize, bonus, met });
+    S.news.unshift('Season ' + S.year + ' over: ' + szOrd(pos) + ' place, ' + szFmt(prize) + ' prize money' + (met ? ' + ' + szFmt(bonus) + ' bonus for meeting the board objective.' : '. The board objective was missed.'));
+  },
+  nextSeason() {
+    const S = SZ.S; if (!S || !S.done) return;
+    S.year++; SZ.rollover(); szBegin(S); S.news.unshift('Season ' + S.year + ' begins. The summer window is open.'); szRepairLineup(S); szSave(); SZ.tab = 'overview'; SZ.render();
+  },
+
+  /* ----- transfers ----- */
+
+  /* ----- the off-season: everyone gets a year older, ratings move, veterans retire, academies refill ----- */
+  rollover() {
+    const S = SZ.S, r = Math.random, my = S.team, rev = { up: [], down: [], retired: [], promoted: [] };
+    TEAMS.forEach(t => {
+      t.players.slice().forEach(p => {
+        const old = p.ovr; p.age++;
+        if (szRetires(p, r)) {
+          t.players = t.players.filter(x => x !== p); delete t.byId[p.id];
+          if (t.id === my) rev.retired.push(p.name + ' (' + p.age + ', ' + p.pos + ' ' + old + ')'); else if (old >= 80) S.news.unshift(p.name + ' (' + TEAM_BY_ID[t.id].short + ', ' + p.age + ') has retired.');
+          return;
+        }
+        szSetOvr(p, p.ovr + szDelta(p, r)); if (p.age <= 27) p.pt = Math.max(p.ovr, p.pt + (r() < 0.3 ? (r() < 0.5 ? -1 : 1) : 0)); else p.pot = p.ovr;
+        if (t.id === my) { const d = p.ovr - old; if (d > 0) rev.up.push([d, p.name + ' ' + old + ' → ' + p.ovr]); else if (d < 0) rev.down.push([d, p.name + ' ' + old + ' → ' + p.ovr]); }
+      });
+      // the academy: prospects grow a year, 20-year-olds graduate or are released, a new intake arrives
+      let ac = S.acad[t.id] || []; const grads = [];
+      ac.forEach(y => { y.a++; const gap = y.pt - y.o; y.o = Math.max(30, Math.min(y.pt, y.o + Math.round(gap / Math.max(1, 26 - y.a) + (r() * 2 - 1) * 1.2))); });
+      ac = ac.filter(y => { if (y.a >= 20) { grads.push(y); return false; } return true; });
+      grads.sort((a, b) => b.pt - a.pt).forEach(y => {
+        const keep = t.players.length < SZ_MAX && (t.id === my ? y.pt >= 72 : y.pt >= 70 || t.players.length < 24);
+        if (keep) { const p = szProspectPlayer(y, t); if (t.id === my) rev.promoted.push(p.name + ' (' + p.pos + ' ' + p.ovr + ', potential ' + szStars(p.pot) + ')'); }
+        else if (t.id === my) rev.promoted.push(y.n + ' left the academy (released)');
+      });
+      for (let i = 0; i < 3 && ac.length < 12; i++) ac.push(szProspect(S, t.id, 15, r));
+      while (ac.length < 8) ac.push(szProspect(S, t.id, 15 + Math.floor(r() * 4), r));
+      if (S.year >= (S.gen[t.id] || 0)) { // a special talent comes through every 4-5 seasons
+        ac.push(szGem(S, t.id, r)); S.gen[t.id] = S.year + 4 + Math.floor(r() * 2);
+        if (t.id === my) S.news.unshift('A special talent has joined the academy: ' + ac[ac.length - 1].n + '. Check the Academy tab.');
+      }
+      S.acad[t.id] = ac;
+      SZ.fillSquad(t, t.id === my ? SZ_MIN : 22, t.id === my ? SZ_MINP : { GK: 2, DF: 5, MF: 5, FW: 3 }, rev);
+      while (t.id !== my && t.players.length > SZ_MAX) { const w = t.players.filter(p => szCount(t, p.pos) > 3).sort((a, b) => a.ovr - b.ovr)[0]; t.players = t.players.filter(x => x !== w); delete t.byId[w.id]; }
+    });
+    S.review = { up: rev.up.sort((a, b) => b[0] - a[0]).slice(0, 6).map(x => x[1]), down: rev.down.sort((a, b) => a[0] - b[0]).slice(0, 6).map(x => x[1]), retired: rev.retired, promoted: rev.promoted };
+    rev.retired.forEach(n => S.news.unshift('Retired: ' + n + '.'));
+  },
+  fillSquad(t, min, minp, rev) { // after retirements: bring in academy players (or a free agent) so the squad stays legal
+    const S = SZ.S, mine = t.id === S.team, ac = S.acad[t.id];
+    const need = () => { for (const pos of Object.keys(minp)) if (szCount(t, pos) < minp[pos]) return pos; return t.players.length < min ? '' : null; };
+    for (let g = 0; g < 30; g++) {
+      const pos = need(); if (pos === null) break;
+      let y = ac.filter(x => !pos || x.pos === pos).sort((a, b) => b.o + b.pt * 0.3 - a.o - a.pt * 0.3)[0];
+      if (y) ac.splice(ac.indexOf(y), 1); else { const r = Math.random; y = szProspect(S, t.id, 20, r); y.pos = pos || y.pos; y.o = 50 + Math.floor(r() * 12); y.pt = y.o + 3; }
+      const p = szProspectPlayer(y, t); if (mine && rev) rev.promoted.push(p.name + ' (' + p.pos + ' ' + p.ovr + ') joined the squad to keep it legal');
+    }
+  },
+  /* ----- academy and shirt numbers ----- */
+  callup(k) {
+    const S = SZ.S, t = TEAM_BY_ID[S.team], ac = S.acad[S.team], y = ac.find(x => x.k === k); if (!y) return;
+    if (t.players.length >= SZ_MAX) { SZ.flash('Your squad is full (' + SZ_MAX + ' players).'); return; }
+    ac.splice(ac.indexOf(y), 1); const p = szProspectPlayer(y, t);
+    S.news.unshift('Called up ' + p.name + ' (' + p.pos + ' ' + p.ovr + ', age ' + p.age + ') from the academy.'); SZ.flash(p.name + ' joins the first team as #' + p.num + '. You can change his number in the Squad tab.'); szSave(); SZ.render();
+  },
+  release(k) {
+    const S = SZ.S, ac = S.acad[S.team], y = ac.find(x => x.k === k); if (!y) return;
+    ac.splice(ac.indexOf(y), 1); S.news.unshift('Released academy player ' + y.n + '.'); SZ.flash('Released ' + y.n + '.'); szSave(); SZ.render();
+  },
+  setNum(id, val) {
+    const S = SZ.S, t = TEAM_BY_ID[S.team], p = t.byId[id]; if (!p) return; const v = Math.round(+val);
+    if (!(v >= 1 && v <= 99)) { SZ.flash('Pick a number from 1 to 99.'); SZ.render(); return; }
+    if (v === p.num) { SZ.render(); return; }
+    const q = t.players.find(x => x !== p && x.num === v), group = q ? [p, q] : [p], map = {}, olds = group.map(x => x.id);
+    olds.forEach(i => { delete t.byId[i]; });
+    if (q) { const n = p.num; p.num = v; q.num = n; } else p.num = v;
+    group.forEach((x, i) => { x.id = t.id + x.num; t.byId[x.id] = x; map[olds[i]] = x.id; });
+    const L = S.lineup; if (L) { L.ids = L.ids.map(i => map[i] || i); L.bench = (L.bench || []).map(i => map[i] || i); }
+    SZ.flash(q ? p.name + ' takes #' + v + ' and ' + q.name + ' swaps to #' + q.num + '.' : p.name + ' now wears #' + v + '.'); szSave(); SZ.render();
+  },
+  drawFaces() {
+    const S = SZ.S, kit = TEAM_BY_ID[S.team].kit;
+    document.querySelectorAll('#sz-body canvas.face').forEach(c => {
+      const y = S.acad[S.team].find(x => x.k === c.dataset.k); if (!y) return; const g = c.getContext('2d'); g.clearRect(0, 0, c.width, c.height);
+      drawPlayer(g, c.width / 2, 178, { kit, skin: y.s, hair: HAIR_COLS[y.hc - 1], style: HAIR_TYPES[y.ht - 1], facial: FACIALS[y.f - 1], beard: y.bc ? HAIR_COLS[y.bc - 1] : undefined, num: '', face: 0, step: 0, run: 0, t: 0, s: 3.1 });
+    });
+  },
+  drawSquadFaces() {
+    const S = SZ.S, t = TEAM_BY_ID[S.team];
+    document.querySelectorAll('#sz-body canvas.pf').forEach(c => {
+      const p = t.byId[c.dataset.id]; if (!p) return; const g = c.getContext('2d'); g.clearRect(0, 0, 64, 64);
+      drawPlayer(g, 32, 158, { kit: p.pos === 'GK' ? GK_KIT : t.kit, skin: p.skin, hair: p.hair, style: p.style, facial: p.facial, beard: p.beard, num: '', face: 0, step: 0, run: 0, t: 0, s: 2.75 });
+    });
+  },
+  hAcademy(S) {
+    const t = TEAM_BY_ID[S.team], ac = S.acad[S.team].slice().sort((a, b) => b.a - a.a || b.pt - a.pt);
+    return '<p class="hint">Your academy has <b>' + ac.length + '</b> prospects aged 15-19. Call anyone up to the first team at any time (squad max ' + SZ_MAX + '). Stars show how good a prospect could become. Prospects improve every off-season; at 20 they graduate to the squad if their potential is high and there is room, otherwise they leave.</p>' +
+      '<div class="acgrid">' + ac.map(y => { const armed = SZ.arm === 'rel:' + y.k;
+        return '<div class="acd"><canvas class="face" width="72" height="72" data-k="' + y.k + '"></canvas><div class="aci"><b>' + esc(y.n) + (y.gem ? ' <span class="gem">Wonderkid</span>' : '') + '</b><span class="mute">' + y.pos + ' · age ' + y.a + '</span><span>OVR <b class="ovr">' + y.o + '</b></span><span class="stars">' + szStars(y.pt) + '</span></div>' +
+          '<div class="acb"><button type="button" class="btn sb" data-act="call" data-id="' + y.k + '"' + (t.players.length >= SZ_MAX ? ' disabled title="Squad is full"' : '') + '>Call up</button><button type="button" class="btn ghost sb" data-act="rel" data-id="' + y.k + '">' + (armed ? 'Confirm?' : 'Release') + '</button></div></div>'; }).join('') + '</div>';
+  },
+  hReview(S) {
+    const R = S.review; if (!R) return '';
+    const li = (h, a, none) => '<h4>' + h + '</h4>' + (a.length ? '<ul class="sznews">' + a.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '<p class="mute">' + none + '</p>');
+    return '<div class="szcard wide"><h3>Off-season review</h3><div class="szgrid">' + '<div>' + li('Improved', R.up, 'Nobody improved.') + '</div><div>' + li('Declined', R.down, 'Nobody declined.') + '</div><div>' + li('Retired', R.retired, 'No retirements.') + li('Academy', R.promoted, 'No graduates.') + '</div></div></div>';
+  },
+  flash(t, kind) { const f = $('sz-flash'); f.textContent = t; f.hidden = !t; f.className = 'szflash' + (kind ? ' ' + kind : ''); clearTimeout(SZ.flashT); if (t) SZ.flashT = setTimeout(() => { f.hidden = true; }, 5000); },
+  buy(pid) {
+    const S = SZ.S, all = TEAMS.flatMap(t => t.players), p = all.find(x => x.id === pid); if (!p || p.team === S.team) return;
+    const why = szBuyBlock(S, p); if (why) { SZ.flash(why + '.'); return; }
+    const fee = szAsk(p), from = TEAM_BY_ID[p.team], oldId = p.id, fromId = p.team;
+    const q = szMove(oldId, fromId, S.team); S.budget = Math.round((S.budget - fee) * 10) / 10;
+    S.moves.push({ pid: oldId, from: fromId, to: S.team, num: q.num, fee });
+    S.news.unshift('Signed ' + q.name + ' (' + q.pos + ' ' + q.ovr + ') from ' + from.name + ' for ' + szFmt(fee) + '.');
+    SZ.flash('Signed ' + q.name + ' for ' + szFmt(fee) + '!'); szSave(); SZ.render();
+  },
+  sell(pid) {
+    const S = SZ.S, my = TEAM_BY_ID[S.team], p = my.byId[pid]; if (!p) return;
+    const why = szSellBlock(S, p); if (why) { SZ.flash(why + '.'); return; }
+    const cands = TEAMS.filter(t => t.id !== S.team && t.players.length < SZ_MAX), avg = cands.reduce((s, t) => s + szCount(t, p.pos), 0) / cands.length;
+    const needy = cands.filter(t => szCount(t, p.pos) <= avg), pool = needy.length ? needy : cands, to = pool[(Math.random() * pool.length) | 0];
+    const fee = szSellFee(p), oldId = p.id, name = p.name;
+    const q = szMove(oldId, S.team, to.id); S.budget = Math.round((S.budget + fee) * 10) / 10;
+    S.moves.push({ pid: oldId, from: S.team, to: to.id, num: q.num, fee: -fee });
+    S.news.unshift('Sold ' + name + ' to ' + to.name + ' for ' + szFmt(fee) + '.');
+    szRepairLineup(S); SZ.flash('Sold ' + name + ' to ' + to.name + ' for ' + szFmt(fee) + '.'); szSave(); SZ.render();
+  },
+
+  /* ----- drawing ----- */
+  render() {
+    const S = SZ.S; if (!S) return; const me = TEAM_BY_ID[S.team], wd = szWindow(S);
+    const cc = $('sz-crest').getContext('2d'); cc.clearRect(0, 0, 64, 64); drawShirtIcon(cc, me.kit, 64, 64);
+    $('sz-title').textContent = me.name;
+    $('sz-sub').textContent = S.done ? 'Season ' + S.year + ' complete' : 'Season ' + S.year + ' · Matchday ' + (S.week + 1) + ' of 38';
+    $('sz-budget').innerHTML = '<span class="mute">Budget</span> <b>' + szFmt(S.budget) + '</b> <span class="win ' + (wd.open ? 'on' : '') + '">' + (wd.open ? 'Window open' : 'Window closed') + '</span>';
+    $('b-szsim').disabled = S.done; $('b-szsim').textContent = 'Sim matchday ' + (S.week + 1);
+    const pb = $('b-szplay'); pb.disabled = S.done; pb.textContent = S.done ? 'Season complete' : 'Play matchday ' + (S.week + 1);
+    const tabs = [['overview', 'Overview'], ['table', 'Table'], ['fixtures', 'Fixtures'], ['squad', 'Squad'], ['lineup', 'Lineup'], ['academy', 'Academy'], ['transfers', 'Transfers'], ['stats', 'Stats']];
+    $('sz-tabs').innerHTML = tabs.map(([k, l]) => '<button type="button" class="szt' + (SZ.tab === k ? ' on' : '') + '" data-tab="' + k + '">' + l + '</button>').join('');
+    const body = $('sz-body'), fk = focusKey();
+    body.innerHTML = ({ overview: SZ.hOverview, table: SZ.hTable, fixtures: SZ.hFixtures, squad: SZ.hSquad, lineup: SZ.hLineup, academy: SZ.hAcademy, transfers: SZ.hTransfers, stats: SZ.hStats })[SZ.tab](S);
+    if (SZ.tab === 'transfers') SZ.renderList(); else if (SZ.tab === 'academy') SZ.drawFaces(); else if (SZ.tab === 'squad') SZ.drawSquadFaces();
+    restoreFocus(fk);
+  },
+  dot(t) { return '<i class="dot" style="background:' + t.kit.body + ';border-color:' + (t.kit.accent || '#fff') + '"></i>'; },
+  hOverview(S) {
+    const me = TEAM_BY_ID[S.team], tb = szTable(S), pos = tb.findIndex(r => r.id === S.team) + 1, wd = szWindow(S);
+    let next = '';
+    if (S.done) {
+      const h = S.hist[S.hist.length - 1], ch = TEAM_BY_ID[h.champ];
+      next = '<div class="szcard"><h3>Season ' + h.year + ' complete</h3><p>You finished <b>' + szOrd(h.pos) + '</b> on ' + h.pts + ' points. Champions: <b>' + esc(ch.name) + '</b>.</p>' +
+        '<p>Board objective (' + esc(S.obj.text) + '): <b class="' + (h.met ? 'win' : 'lose') + '">' + (h.met ? 'MET' : 'MISSED') + '</b></p>' +
+        '<p>Prize money: <b>' + szFmt(h.prize) + '</b>' + (h.bonus ? ' + <b>' + szFmt(h.bonus) + '</b> objective bonus' : '') + '. New budget: <b>' + szFmt(S.budget) + '</b>.</p>' +
+        '<div class="row"><button class="btn" data-act="next">Start season ' + (S.year + 1) + '</button></div></div>';
+    } else {
+      const fx = S.fx[S.week].find(x => x.includes(S.team)), home = fx[0] === S.team, opp = TEAM_BY_ID[home ? fx[1] : fx[0]], orow = tb.find(r => r.id === opp.id), op = tb.indexOf(orow) + 1;
+      next = '<div class="szcard"><h3>Next match</h3><div class="szfix">' + SZ.dot(me) + '<b>' + esc(me.name) + '</b> <span class="mute">' + (home ? 'vs' : 'at') + '</span> ' + SZ.dot(opp) + '<b>' + esc(opp.name) + '</b></div>' +
+        '<p class="mute">Matchday ' + (S.week + 1) + ' · ' + (home ? 'Home' : 'Away') + ' · they are ' + szOrd(op) + ' · squad rating ' + szRating(opp).toFixed(1) + ' vs your ' + szRating(me).toFixed(1) + '. You always attack to the right, home or away.</p></div>';
+    }
+    const form = tb.find(r => r.id === S.team).form.slice(-5).map(c => '<i class="fm ' + c + '">' + c + '</i>').join('') || '<span class="mute">no matches yet</span>';
+    const o = S.opts, sel = (id, lab, opts, v) => '<label>' + lab + '<select id="' + id + '">' + opts.map(([val, t]) => '<option value="' + val + '"' + (String(v) === String(val) ? ' selected' : '') + '>' + t + '</option>').join('') + '</select></label>';
+    return '<div class="szgrid">' + next +
+      '<div class="szcard"><h3>Club</h3><p>League position: <b>' + (S.week ? szOrd(pos) : '-') + '</b> · ' + tb.find(r => r.id === S.team).Pts + ' pts</p><p>Form: ' + form + '</p><p>Board objective: <b>' + esc(S.obj.text) + '</b></p><p class="mute">' + esc(wd.text) + '</p></div>' +
+      '<div class="szcard"><h3>Match settings</h3><div class="opts">' +
+      sel('sz-len', 'Match length', [[2, '2 min'], [4, '4 min'], [6, '6 min'], [8, '8 min']], o.minutes) + sel('sz-diff', 'CPU level', [[0, 'Easy'], [1, 'Normal'], [2, 'Hard']], o.diff) +
+      sel('sz-pace', 'Game speed', [[0.6, 'Relaxed'], [0.75, 'Normal'], [0.9, 'Fast']], o.pace) + sel('sz-time', 'Time', [['rand', 'Random'], ['day', 'Day'], ['night', 'Night']], o.time) + sel('sz-weather', 'Weather', [['rand', 'Random'], ['clear', 'Clear'], ['rain', 'Rain']], o.weather) + '</div></div>' +
+      SZ.hReview(S) + '<div class="szcard wide"><h3>News</h3>' + (S.news.length ? '<ul class="sznews">' + S.news.slice(0, 12).map(n => '<li>' + esc(n) + '</li>').join('') + '</ul>' : '<p class="mute">Nothing yet.</p>') + '</div></div>';
+  },
+  hTable(S) {
+    const tb = szTable(S);
+    return '<div class="sztw"><table class="szt2"><thead><tr><th>#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th><th class="fmh">Form</th></tr></thead><tbody>' +
+      tb.map((r, i) => { const t = TEAM_BY_ID[r.id], z = i < 4 ? 'z1' : i === 4 ? 'z2' : i >= 17 ? 'z3' : '';
+        return '<tr class="' + z + (r.id === S.team ? ' me' : '') + '"><td>' + (i + 1) + '</td><td class="l">' + SZ.dot(t) + esc(t.name) + '</td><td>' + r.P + '</td><td>' + r.W + '</td><td>' + r.D + '</td><td>' + r.L + '</td><td>' + r.GF + '</td><td>' + r.GA + '</td><td>' + (r.GF - r.GA > 0 ? '+' : '') + (r.GF - r.GA) + '</td><td><b>' + r.Pts + '</b></td><td class="fmh">' + r.form.slice(-5).map(c => '<i class="fm ' + c + '">' + c + '</i>').join('') + '</td></tr>'; }).join('') +
+      '</tbody></table></div><p class="hint"><i class="zk z1"></i> Champions League · <i class="zk z2"></i> Europa League · <i class="zk z3"></i> Relegation</p>';
+  },
+  hFixtures(S) {
+    const mine = S.fx.map((row, w) => { const i = row.findIndex(x => x.includes(S.team)), [h, a] = row[i], home = h === S.team, o = TEAM_BY_ID[home ? a : h], r = S.res[w] && S.res[w][i];
+      let res = '<span class="mute">-</span>', cl = ''; if (r) { const g = home ? r[0] : r[1], c = home ? r[1] : r[0]; cl = g > c ? 'W' : g < c ? 'L' : 'D'; res = '<i class="fm ' + cl + '">' + cl + '</i> ' + g + '-' + c; }
+      return '<div class="szr f3' + (w === S.week && !S.done ? ' cur' : '') + '"><span class="n">' + (w + 1) + '</span><span class="nm">' + (home ? 'vs ' : 'at ') + SZ.dot(o) + esc(o.name) + '</span><span class="rs">' + res + '</span></div>'; }).join('');
+    const last = S.res.length - 1, md = SZ.md === null ? Math.max(0, last) : Math.min(Math.max(SZ.md, 0), Math.max(0, last));
+    let right = '<p class="mute">No matchdays played yet.</p>';
+    if (S.res[md]) right = '<div class="mdnav"><button type="button" class="btn ghost" data-act="md" data-v="' + (md - 1) + '"' + (md <= 0 ? ' disabled' : '') + '>&lt;</button><b>Matchday ' + (md + 1) + '</b><button type="button" class="btn ghost" data-act="md" data-v="' + (md + 1) + '"' + (md >= last ? ' disabled' : '') + '>&gt;</button></div>' +
+      S.fx[md].map(([h, a], i) => { const r = S.res[md][i], th = TEAM_BY_ID[h], ta = TEAM_BY_ID[a], m = h === S.team || a === S.team; return '<div class="szm' + (m ? ' me' : '') + '"><span class="l">' + SZ.dot(th) + esc(th.name) + '</span><b>' + r[0] + ' - ' + r[1] + '</b><span class="r">' + esc(ta.name) + SZ.dot(ta) + '</span></div>'; }).join('');
+    return '<div class="szgrid"><div class="szcard"><h3>Your fixtures</h3><div class="szlist">' + mine + '</div></div><div class="szcard"><h3>Results</h3>' + right + '</div></div>';
+  },
+  pRow(p, extra, edit, photo) {
+    return '<div class="szr' + (photo ? ' ph' : '') + '"><span class="n">' + (edit ? '<input class="nin" type="number" min="1" max="99" value="' + p.num + '" data-id="' + p.id + '" aria-label="Shirt number for ' + esc(p.name) + '">' : '#' + p.num) + '</span><span class="nm">' + esc(p.name) + '</span>' + (photo ? '<canvas class="pf" width="64" height="64" data-id="' + p.id + '"></canvas>' : '') + '<span class="ps ' + p.pos + '">' + p.pos + '</span><span class="ov">' + p.ovr + '</span><span class="ag" title="Age">' + p.age + '</span>' + extra + '</div>';
+  },
+  hSquad(S) {
+    const t = TEAM_BY_ID[S.team], wd = szWindow(S);
+    const grp = ['GK', 'DF', 'MF', 'FW'].map(pos => '<h3>' + ({ GK: 'Goalkeepers', DF: 'Defenders', MF: 'Midfielders', FW: 'Forwards' })[pos] + '</h3>' +
+      t.players.filter(p => p.pos === pos).sort((a, b) => b.ovr - a.ovr).map(p => {
+        const why = szSellBlock(S, p), armed = SZ.arm === 'sell:' + p.id, g = (S.sc[p.name] && S.sc[p.name].t === t.id) ? S.sc[p.name].g : 0;
+        return SZ.pRow(p, '<span class="gl">' + (g ? g + ' ⚽' : '') + '</span><span class="vl">' + szFmt(szVal(p)) + '</span><button type="button" class="btn ghost sb" data-act="sell" data-id="' + p.id + '"' + (why ? ' disabled title="' + esc(why) + '"' : '') + '>' + (armed ? 'Confirm?' : 'Sell ' + szFmt(szSellFee(p))) + '</button>', true, true);
+      }).join('')).join('');
+    return '<p class="hint">Squad: <b>' + t.players.length + '</b> players (min ' + SZ_MIN + ', max ' + SZ_MAX + '; at least ' + SZ_MINP.GK + ' GK, ' + SZ_MINP.DF + ' DF, ' + SZ_MINP.MF + ' MF, ' + SZ_MINP.FW + ' FW). ' + esc(wd.text) + ' You set your starting five before each match.</p><div class="szlist">' + grp + '</div>';
+  },
+  hTransfers(S) {
+    const wd = szWindow(S);
+    return '<p class="hint ' + (wd.open ? 'win' : 'lose') + '">' + esc(wd.text) + ' Selling gives 85% of a player\'s value; buying costs 15-30% over it.</p>' +
+      '<div class="szfilter"><label>Search<input id="sz-q" type="text" placeholder="name" value="' + esc(SZ.f.q) + '" autocomplete="off" spellcheck="false"></label>' +
+      '<label>Position<select id="sz-pos"><option value="">All</option>' + ['GK', 'DF', 'MF', 'FW'].map(p => '<option' + (SZ.f.pos === p ? ' selected' : '') + '>' + p + '</option>').join('') + '</select></label>' +
+      '<label>Club<select id="sz-club"><option value="">All clubs</option>' + TEAMS.filter(t => t.id !== S.team).map(t => '<option value="' + t.id + '"' + (SZ.f.club === t.id ? ' selected' : '') + '>' + esc(t.name) + '</option>').join('') + '</select></label>' +
+      '<label>Sort<select id="sz-sort">' + [['ovr', 'Rating'], ['price', 'Price (low)'], ['priceh', 'Price (high)'], ['name', 'Name']].map(([v, l]) => '<option value="' + v + '"' + (SZ.f.sort === v ? ' selected' : '') + '>' + l + '</option>').join('') + '</select></label></div>' +
+      '<div class="szlist" id="sz-list"></div>';
+  },
+  renderList() {
+    const S = SZ.S, f = SZ.f, q = f.q.trim().toLowerCase(); const fk = focusKey();
+    let l = TEAMS.filter(t => t.id !== S.team && (!f.club || t.id === f.club)).flatMap(t => t.players).filter(p => (!f.pos || p.pos === f.pos) && (!q || p.name.toLowerCase().includes(q)));
+    l.sort(f.sort === 'price' ? (a, b) => szAsk(a) - szAsk(b) || b.ovr - a.ovr : f.sort === 'priceh' ? (a, b) => szAsk(b) - szAsk(a) : f.sort === 'name' ? (a, b) => a.name.localeCompare(b.name) : (a, b) => b.ovr - a.ovr || a.name.localeCompare(b.name));
+    const n = l.length; l = l.slice(0, 60);
+    $('sz-list').innerHTML = l.map(p => { const why = szBuyBlock(S, p), t = TEAM_BY_ID[p.team], armed = SZ.arm === 'buy:' + p.id;
+      return SZ.pRow(p, '<span class="cl">' + SZ.dot(t) + esc(t.short) + '</span><span class="vl">' + szFmt(szAsk(p)) + '</span><button type="button" class="btn sb" data-act="buy" data-id="' + p.id + '"' + (why ? ' disabled title="' + esc(why) + '"' : '') + '>' + (armed ? 'Confirm?' : 'Buy') + '</button>'); }).join('') +
+      (n > 60 ? '<p class="hint">Showing the top 60 of ' + n + '. Narrow it with the filters.</p>' : '') + (n ? '' : '<p class="mute">No players match.</p>');
+    restoreFocus(fk);
+  },
+  hStats(S) {
+    const l = Object.values(S.sc).sort((a, b) => b.g - a.g || a.n.localeCompare(b.n)).slice(0, 15);
+    return '<div class="szcard"><h3>Top scorers</h3>' + (l.length ? '<div class="szlist">' + l.map((e, i) => { const t = TEAM_BY_ID[e.t]; return '<div class="szr st' + (e.t === S.team ? ' cur' : '') + '"><span class="n">' + (i + 1) + '</span><span class="nm">' + esc(e.n) + '</span><span class="cl">' + SZ.dot(t) + esc(t.short) + '</span><span class="ov">' + e.g + '</span></div>'; }).join('') + '</div>' : '<p class="mute">No goals yet.</p>') + '</div>' +
+      (S.hist.length ? '<div class="szcard"><h3>Seasons</h3><ul class="sznews">' + S.hist.map(h => '<li>Season ' + h.year + ': ' + szOrd(h.pos) + ' (' + h.pts + ' pts), champions ' + esc(TEAM_BY_ID[h.champ].name) + ' · objective ' + (h.met ? 'met' : 'missed') + '</li>').join('') + '</ul></div>' : '');
+  }
+};
+
+/* ---- wiring ---- */
+$('b-sz').onclick = () => { Snd.init(); SZ.openStart(); };
+$('b-szc').onclick = () => { Snd.init(); const s = szLoad(); if (s) SZ.enter(s); };
+$('b-szback0').onclick = () => show('s-title');
+$('b-szgo').onclick = () => SZ.start();
+$('b-szmenu').onclick = () => SZ.exit();
+$('b-szplay').onclick = () => { Snd.init(); SZ.play(); };
+$('b-szsim').onclick = () => { if (!$('b-szsim').disabled) SZ.simulate(false); };
+$('b-szsim2').onclick = () => SZ.simulate(true);
+$('sz-tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (!b) return; SZ.tab = b.dataset.tab; SZ.arm = null; SZ.render(); const n = document.querySelector('#sz-tabs .szt.on'); if (n) n.focus({ preventScroll: true }); });
+$('sz-body').addEventListener('click', e => {
+  const a = e.target.closest('[data-act]'); if (!a || a.disabled) return; const act = a.dataset.act;
+  if (act === 'call') { SZ.arm = null; SZ.callup(a.dataset.id); return; }
+  if (act === 'buy' || act === 'sell' || act === 'rel') {
+    const key = act + ':' + a.dataset.id;
+    if (SZ.arm !== key) { SZ.arm = key; if (SZ.tab === 'transfers') SZ.renderList(); else SZ.render(); const n = document.querySelector('[data-act="' + act + '"][data-id="' + a.dataset.id + '"]'); if (n) n.focus({ preventScroll: true }); return; }
+    SZ.arm = null; if (act === 'buy') SZ.buy(a.dataset.id); else if (act === 'rel') SZ.release(a.dataset.id); else SZ.sell(a.dataset.id);
+  } else if (act === 'next') SZ.nextSeason();
+  else if (act === 'edlineup') SZ.editDefault();
+  else if (act === 'md') { SZ.md = +a.dataset.v; SZ.render(); }
+});
+$('sz-body').addEventListener('input', e => { if (e.target.id === 'sz-q') { SZ.f.q = e.target.value; SZ.arm = null; SZ.renderList(); } });
+$('sz-body').addEventListener('change', e => {
+  if (e.target.classList.contains('nin')) { SZ.setNum(e.target.dataset.id, e.target.value); return; }
+  const t = e.target, S = SZ.S, m = { 'sz-pos': 'pos', 'sz-club': 'club', 'sz-sort': 'sort' };
+  if (m[t.id]) { SZ.f[m[t.id]] = t.value; SZ.arm = null; SZ.renderList(); return; }
+  const o = { 'sz-len': 'minutes', 'sz-diff': 'diff', 'sz-pace': 'pace', 'sz-time': 'time', 'sz-weather': 'weather' }[t.id];
+  if (o) { S.opts[o] = (o === 'time' || o === 'weather') ? t.value : +t.value; szSave(); }
+});
+SZ.refreshTitle();
 
 /* ====================================================================
    Play with a Friend - two humans, one authoritative host.
@@ -3715,7 +4403,9 @@ function mpPeerRoom(role, code) {
       leave() { try { if (conn) conn.close(); } catch (e) { } try { peer.destroy(); } catch (e) { } return Promise.resolve(); }
     };
     const fail = e => { if (!done) { done = true; reject(e); } };
-    const cfg = { debug: 0 };
+    const cfg = { debug: 0, config: { iceCandidatePoolSize: 4, iceServers: [
+      { urls: ['stun:stun.l.google.com:19302', 'stun:stun1.l.google.com:19302', 'stun:stun2.l.google.com:19302'] },
+      { urls: 'stun:stun.cloudflare.com:3478' }, { urls: 'stun:global.stun.twilio.com:3478' }, { urls: 'stun:stun.nextcloud.com:443' }] } };
     const PC = mpPeerCtor();
     peer = role === 'host' ? new PC('pf-' + code.toLowerCase(), cfg) : new PC(cfg);
     peer.on('error', e => { if (done) { if (room.err) room.err(e && e.type || 'error'); return; } if (!done) { try { peer.destroy(); } catch (x) { } return fail(new Error(e && e.type === 'unavailable-id' ? 'taken' : e && e.type === 'peer-unavailable' ? 'nogame' : 'noroom: ' + (e && e.type || e))); } });
