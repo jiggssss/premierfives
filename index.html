@@ -213,6 +213,10 @@ body.touch #legend{display:none}
 @media (orientation:portrait){#touch{padding-bottom:max(24px,env(safe-area-inset-bottom))}}
 </style>
 <button class="btn ghost fixed" id="b-mute">♪ Music on</button>
+<style>.padkeys kbd.pb{width:34px;height:34px;min-width:34px;padding:0;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;vertical-align:middle}
+.padkeys kbd.stick::after{content:"";width:16px;height:16px;border-radius:50%;background:currentColor;opacity:.55}
+.padkeys kbd.bump{border-radius:16px 16px 5px 5px;min-width:42px;text-align:center;vertical-align:middle}
+.padkeys .dpad{width:34px;height:34px;vertical-align:middle}.padkeys .dpad path{fill:var(--panel2);stroke:var(--line);stroke-width:2.5;stroke-linejoin:round}</style>
 <section class="screen" id="s-title">
   <canvas id="hero" width="720" height="200" aria-hidden="true"></canvas>
   <h1>Premier<br>Fives</h1>
@@ -226,7 +230,14 @@ body.touch #legend{display:none}
     <span><kbd>J</kbd> cross / stand tackle</span>
     <span><kbd>Space</kbd> switch player</span>
   </div>
-  <p class="hint">Keyboard game. Click the pitch once so it picks up your keys.</p>
+  <div class="keys padkeys" aria-label="Controller controls">
+    <span><kbd class="pb stick" role="img" aria-label="Left stick"></kbd> move</span>
+    <span><kbd class="pb">A</kbd><kbd class="pb">✕</kbd> pass</span>
+    <span><kbd class="pb">B</kbd><kbd class="pb">○</kbd> shoot / stand tackle</span>
+    <span><kbd class="pb">X</kbd><kbd class="pb">□</kbd> cross / slide tackle</span>
+    <span><kbd class="pb">Y</kbd><kbd class="pb">△</kbd> through ball</span>
+    <span><kbd class="bump">LB</kbd><kbd class="bump">L1</kbd> switch player</span>
+  </div>
 </section>
 
 <section class="screen" id="s-friend" hidden>
@@ -605,26 +616,39 @@ window.TEAMS_B = [
 ];
 window.TEAMS_C = [
  { id:"hul", name:"Hull City", short:"HUL", kit:{"body": "#f5a300", "accent": "#111111", "pattern": "stripes", "shorts": "#111111", "socks": "#f5a300", "numColor": "#111111"}, players:[
-  ["Butland",1,"GK",72,1,2,5,1],
-  ["Phillips",12,"GK",64,1,2,5,1],
-  ["Tzolakis",19,"GK",70,2,1,5,2],
-  ["Giles",3,"DF",72,4,1,2,1],
-  ["Coyle",2,"DF",68,1,2,5,2],
-  ["Ajayi",6,"DF",69,5,1,2,4],
-  ["Egan",15,"DF",70,1,2,5,4],
-  ["Mendy",32,"DF",68,5,1,2,1],
-  ["Hughes",4,"DF",66,1,2,5,1],
-  ["Morita",5,"MF",74,2,1,5,1],
-  ["Belloumi",10,"MF",73,3,1,5,2],
-  ["Slater",27,"MF",70,1,2,5,1],
-  ["Crooks",25,"MF",70,1,2,5,4],
-  ["Stroud",21,"MF",67,1,2,5,1],
-  ["Gourna-Douath",29,"MF",72,4,1,2,1],
-  ["McBurnie",9,"FW",71,1,2,2,4],
-  ["Gelhardt",11,"FW",71,1,4,5,1],
-  ["Thomas",7,"FW",68,4,1,2,1],
-  ["Cho",50,"FW",72,4,1,2,1],
-  ["Vaz",47,"FW",66,3,1,5,1]
+  ["Butland",1,"GK",75,1,2,8,7],
+  ["Phillips",12,"GK",66,1,3,8,7],
+  ["Tzolakis",19,"GK",79,2,2,8,1],
+  ["Coyle",2,"DF",70,1,1,11,7],
+  ["Giles",3,"DF",72,1,2,11,5],
+  ["Hughes",4,"DF",74,1,3,8,5],
+  ["Ajayi",6,"DF",75,4,1,2,4],
+  ["Egan",15,"DF",74,1,1,11,6],
+  ["McNair",17,"DF",72,1,3,8,7],
+  ["Norton-Cuffy",18,"DF",75,5,1,3,1],
+  ["Herrington",22,"DF",66,3,1,12,6],
+  ["Targett",23,"DF",72,1,4,8,1],
+  ["Mendy",32,"DF",76,5,1,2,6],
+  ["Morita",5,"MF",74,2,1,5,5],
+  ["Matazo",8,"MF",70,5,1,2,6],
+  ["Hjerto-Dahl",14,"MF",68,1,4,6,1],
+  ["Zambrano",20,"MF",70,4,1,2,6],
+  ["Stroud",21,"MF",74,1,3,8,1],
+  ["Gyabi",24,"MF",68,5,1,7,5],
+  ["Crooks",25,"MF",71,2,2,11,7],
+  ["Dowell",26,"MF",68,1,4,8,6],
+  ["Slater",27,"MF",76,1,2,5,5,3],
+  ["Gourna-Douath",29,"MF",77,5,1,2,6],
+  ["Omur",33,"MF",69,2,1,10,6],
+  ["Mouzakitis",36,"MF",73,2,1,2,1],
+  ["Iroegbunam",42,"MF",76,5,1,12,7],
+  ["Thomas",7,"FW",75,4,1,3,4],
+  ["McBurnie",9,"FW",78,1,3,2,4],
+  ["Belloumi",10,"FW",77,3,1,12,5],
+  ["Gelhardt",11,"FW",73,1,3,8,1],
+  ["Ansah",28,"FW",73,5,1,2,5],
+  ["Vaz",47,"FW",71,5,1,12,6,null,4],
+  ["Cho",50,"FW",74,4,1,12,5]
  ] },
  { id:"ips", name:"Ipswich Town", short:"IPS", kit:{"body": "#003399", "accent": "#ffffff", "pattern": "solid", "shorts": "#ffffff", "socks": "#3a64a3", "numColor": "#ffffff"}, players:[
   ["Palmer",1,"GK",70,1,2,5,1],
@@ -1464,6 +1488,7 @@ class Match {
         this.players.push(p);
       });
     });
+    this.refKit = refKitFor(this, o.refRoll != null ? o.refRoll : Math.random());
     // match officials, benches and the net ripple (visual only)
     this.off = { l1: { x: 600, y: PITCH.T - 6, step: 0, fx: 1 }, l2: { x: 600, y: PITCH.B + 6, step: 0, fx: 1 }, ref: { x: 560, y: 300, step: 0, fx: 1, point: null } };
     this.off.f4 = { x: 600, y: PITCH.B + 16, step: 0, fx: 1 };
@@ -2289,8 +2314,9 @@ Object.assign(Match.prototype, {
       const vx = clamp((tx - e.x) * k, -vmax, vmax), vy = clamp((ty - e.y) * k, -vmax, vmax);
       e.x += vx * dt; e.y += vy * dt; e.step += Math.hypot(vx, vy) * dt * 0.055; if (Math.abs(vx) > 8) e.fx = Math.sign(vx);
     };
-    mv(O.l1, clamp(xmax, P.L + 30, P.R - 30), P.T - 6, 200, 3);
-    mv(O.l2, clamp(xmin, P.L + 30, P.R - 30), P.B + 6, 200, 3);
+    const goal = this.state === 'goal'; // after a goal the linesmen clear out of the way of celebrations
+    mv(O.l1, goal ? 600 : clamp(xmax, P.L + 30, P.R - 30), P.T - 6, 200, 3); // top side: halfway line
+    mv(O.l2, goal ? 318 : clamp(xmin, P.L + 30, P.R - 30), P.B + 6, 200, 3); // dugout side: start of the left technical area
     const R = O.ref;
     if (this.state === 'goal') { const sg = b.x > 600 ? 1 : -1; mv(R, (sg > 0 ? P.R : P.L) - sg * 250, P.CY - 130, 170, 2.2); R.point = { dx: sg }; }
     else { R.point = null; mv(R, clamp(b.x + (b.x < 600 ? 55 : -55), P.L + 60, P.R - 60), clamp(b.y + (b.y < P.CY ? 90 : -90), P.T + 25, P.B - 25), 150, 2.2); }
@@ -2682,6 +2708,18 @@ const pitchImg = document.createElement('canvas'); pitchImg.width = 1200; pitchI
   const sw = (P.R - P.L) / 12;
   for (let i = 0; i < 12; i++) { g.fillStyle = i % 2 ? '#1f7b47' : '#238a50'; g.fillRect(P.L + i * sw, P.T, sw, P.B - P.T); }
   g.fillStyle = '#195f38'; g.fillRect(0, 0, 1200, P.T - 14); g.fillRect(0, P.B + 14, 1200, 720 - P.B - 14); g.fillRect(0, 0, P.L - 14, 720); g.fillRect(P.R + 14, 0, 1200 - P.R - 14, 720);
+  // grass texture: mottled patches, then thousands of short blades (painted once, under the lines)
+  let sd = 7; const rand = () => { sd = (sd * 16807) % 2147483647; return sd / 2147483647; };
+  for (let i = 0; i < 700; i++) {
+    g.fillStyle = rand() < 0.5 ? 'rgba(0,30,10,.05)' : 'rgba(190,255,160,.035)';
+    g.beginPath(); g.ellipse(rand() * 1200, rand() * 720, 6 + rand() * 20, 3 + rand() * 9, 0, 0, 7); g.fill();
+  }
+  g.lineWidth = 1.3;
+  ['rgba(8,55,25,.38)', 'rgba(15,80,38,.32)', 'rgba(120,200,110,.26)', 'rgba(185,235,140,.16)'].forEach(col => {
+    g.strokeStyle = col; g.beginPath();
+    for (let i = 0; i < 6500; i++) { const x = rand() * 1200, y = rand() * 720, h = 3 + rand() * 4; g.moveTo(x, y); g.lineTo(x + (rand() - 0.5) * 3, y - h); }
+    g.stroke();
+  });
   g.strokeStyle = 'rgba(255,255,255,.8)'; g.lineWidth = 3;
   g.strokeRect(P.L, P.T, P.R - P.L, P.B - P.T);
   g.beginPath(); g.moveTo(600, P.T); g.lineTo(600, P.B); g.stroke();
@@ -2938,7 +2976,17 @@ function renderMatch(g, m, t) {
 /* ---- stadium crew: stewards, ball boys, dugouts, officials, nets ---- */
 const K_STEW = { body: '#d9f20a', accent: '#9fb000', pattern: 'solid', shorts: '#1c2230', socks: '#1c2230', collar: '#9fb000', sleeve: '#d9f20a', numColor: '#000' };
 const K_BALL = { body: '#ff5c8a', accent: '#ffffff', pattern: 'solid', shorts: '#222c44', socks: '#222c44', collar: '#ffffff', sleeve: '#ff5c8a', numColor: '#000' };
-const K_REF = { body: '#f4d000', accent: '#111111', pattern: 'solid', shorts: '#111111', socks: '#111111', collar: '#111111', sleeve: '#f4d000', numColor: '#000' };
+const mkRef = (body, ink, min) => ({ body, accent: ink, pattern: 'solid', shorts: '#111111', socks: body, collar: ink, sleeve: body, numColor: ink, min });
+// neon teal, neon pink, neon orange, black. min = how far (colDist) it must be from every player's shirt
+const REF_KITS = [mkRef('#00f5d4', '#111111', 150), mkRef('#ff1fbf', '#111111', 125), mkRef('#ff5f00', '#111111', 115), mkRef('#0d0d0d', '#ffffff', 110)];
+const K_REF = REF_KITS[3];
+function refKitFor(m, roll) {
+  const cols = [];
+  m.players.map(p => p.kit).concat(GK_KIT).forEach(k => { cols.push(k.body); if (k.pattern !== 'solid') cols.push(k.accent); });
+  const gap = k => Math.min(...cols.map(c => colDist(k.body, c))) - k.min;
+  const ok = REF_KITS.filter(k => gap(k) >= 0);
+  return ok.length ? ok[Math.floor(roll * ok.length) % ok.length] : REF_KITS.slice().sort((x, y) => gap(y) - gap(x))[0];
+}
 const K_SUIT = { body: '#1a2236', accent: '#ffffff', pattern: 'solid', shorts: '#1a2236', socks: '#1a2236', collar: '#ffffff', sleeve: '#1a2236', numColor: '#000' };
 const LOOKS = [{ skin: 1, hair: '#4a2f1d', style: 'buzz', facial: '' }, { skin: 2, hair: '#1c1613', style: 'medium', facial: 'st' }, { skin: 3, hair: '#1c1613', style: 'bald', facial: '' }, { skin: 4, hair: '#1c1613', style: 'buzz', facial: 'bd' }, { skin: 2, hair: '#7a5130', style: 'medium', facial: '' }, { skin: 5, hair: '#1c1613', style: 'afro', facial: '' }, { skin: 1, hair: '#a98a52', style: 'buzz', facial: 'st' }];
 let crewImg = null;
@@ -3009,7 +3057,7 @@ function isMoving(o, t) { if (o._ls !== o.step) { o._ls = o.step; o._mt = t; } r
 function drawOfficial(g, e, kind, t, sa) {
   const board = kind === 'f4' && sa && (sa.boardUp || sa.phase === 'board' || sa.phase === 'five');
   const L = kind === 'f4' ? { skin: 4, hair: '#1c1613', style: 'buzz', facial: 'gt' } : kind === 'ref' ? { skin: 1, hair: '#4a2f1d', style: 'buzz', facial: 'st' } : kind === 'l1' ? { skin: 2, hair: '#1c1613', style: 'medium', facial: '' } : { skin: 3, hair: '#1c1613', style: 'bald', facial: 'st' };
-  drawPlayer(g, e.x, e.y, Object.assign({ kit: K_REF, face: e.fx, step: e.step, run: isMoving(e, t) ? 1 : 0, t, arms: board ? 2 : kind === 'ref' && e.point ? 4 : 0, pt: e.point ? e.point.dx : 0, s: 1.05 }, L));
+  drawPlayer(g, e.x, e.y, Object.assign({ kit: (App.match && App.match.refKit) || K_REF, face: e.fx, step: e.step, run: isMoving(e, t) ? 1 : 0, t, arms: board ? 2 : kind === 'ref' && e.point ? 4 : 0, pt: e.point ? e.point.dx : 0, s: 1.05 }, L));
   const f = e.fx || 1;
   if (board) {
     const bx = e.x, by = e.y - 92;
@@ -3360,7 +3408,7 @@ function startMatch(noIntro) {
   const mph = !!App.mp && App.mp.role === 'host';
   const awayLU = mph ? App.mp.awayLU : autoLineup(App.away);
   App.startLU = JSON.parse(JSON.stringify(App.lineup)); App.rsArm = false; // kept so Restart can replay the exact same lineup
-  App.match = new Match({ home: App.home, away: App.away, homeLU: App.lineup, awayLU, minutes: App.opts.minutes, diff: App.opts.diff, pace: App.opts.pace, kits: App.kits, human: mph ? 'both' : 'home' });
+  App.match = new Match({ home: App.home, away: App.away, homeLU: App.lineup, awayLU, minutes: App.opts.minutes, diff: App.opts.diff, pace: App.opts.pace, kits: App.kits, human: mph ? 'both' : 'home', refRoll: mph ? App.mp.refRoll : undefined });
   const tv = App.opts.time, wv = App.opts.weather;
   App.match.night = mph ? App.mp.night : tv === 'night' ? true : tv === 'day' ? false : Math.random() < 0.3;
   App.match.rain = mph ? App.mp.rain : wv === 'rain' ? true : wv === 'clear' ? false : Math.random() < 0.1;
@@ -3778,6 +3826,69 @@ function updateTouch() {
   $('cv').addEventListener('pointerdown', () => { if (App.rep) endReplay(App.match); else if (App.intro) endIntro(); });
 })();
 
+/* ---- game controllers (Xbox / PlayStation, "standard" layout): same actions as the keyboard ---- */
+(function () {
+  if (!navigator.getGamepads) return;
+  // button numbers: 0 A/Cross, 1 B/Circle, 2 X/Square, 3 Y/Triangle, 4 LB/L1, 9 Menu/Options
+  const ATT = { 0: 'KeyK', 1: 'KeyL', 2: 'KeyJ', 3: 'KeyI' };  // pass, shoot, cross, through ball
+  const DEF = { 2: 'KeyL', 1: 'KeyJ', 4: 'KeyK' };             // slide tackle, stand tackle, switch player
+  const was = {}, held = {}, dirs = {};
+  const tap = code => window.dispatchEvent(new KeyboardEvent('keydown', { code, bubbles: true }));
+  let navDir = null, navAt = 0;
+  const release = m => { for (const i in held) { if (m) m.keys[held[i]] = false; delete held[i]; } for (const k in dirs) { if (m && dirs[k]) m.keys[k] = false; delete dirs[k]; } };
+  // menus: D-pad or left stick moves, A / Cross selects, B / Circle goes back
+  function menus(pad, scope, now) {
+    const b = i => !!(pad.buttons[i] && pad.buttons[i].pressed), x = pad.axes[0] || 0, y = pad.axes[1] || 0;
+    const dir = b(12) || y < -0.6 ? 'KeyW' : b(13) || y > 0.6 ? 'KeyS' : b(14) || x < -0.6 ? 'KeyA' : b(15) || x > 0.6 ? 'KeyD' : null;
+    if (dir && (dir !== navDir || now > navAt)) { document.body.classList.add('pad'); navAt = now + (dir !== navDir ? 380 : 140); tap(dir); } // holding repeats
+    navDir = dir;
+    const edge = i => b(i) && !was[i], inMatch = !$('s-match').hidden, m = App.match;
+    if (edge(0)) {
+      document.body.classList.add('pad'); Snd.init(); unlockAudio();
+      const items = menuItems(scope), cur = document.activeElement;
+      if (!items.includes(cur)) { if (items[0]) items[0].focus(); } else if (cur.tagName === 'BUTTON') cur.click();
+    } else if (edge(1) || edge(9)) {
+      if (inMatch) { if (App.paused && m && m.state !== 'halftime' && m.state !== 'fulltime') tap('KeyP'); }
+      else if (edge(1)) tap('Escape');
+    }
+    pad.buttons.forEach((bt, i) => { was[i] = bt.pressed; });
+  }
+  function poll(now) {
+    let pads;
+    try { pads = navigator.getGamepads(); } catch (e) { // some embedded previews block controllers: say so once and stop asking
+      const k = document.querySelector('.padkeys');
+      if (k) k.insertAdjacentHTML('afterend', '<p class="hint">Controllers are blocked in this preview. Download the game and open it in your browser to use one.</p>');
+      return;
+    }
+    requestAnimationFrame(poll);
+    const pad = [...pads].find(p => p && p.connected), m = App.match;
+    if (!pad) return;
+    const scope = !(App.rep || App.intro) || $('s-match').hidden ? menuScope() : null;
+    if (scope) { release(m); menus(pad, scope, now); return; }
+    navDir = null;
+    if (!m || $('s-match').hidden) return;
+    const playing = !App.paused && !App.rep && !App.intro && $('overlay').hidden;
+    pad.buttons.forEach((bt, i) => {
+      const down = bt.pressed, edge = down && !was[i]; was[i] = down;
+      if (edge) {
+        if (i === 9) tap(App.rep || App.intro ? 'Space' : 'KeyP');
+        else if (i === 0 && (App.rep || App.intro)) tap('Space');
+        else if (playing) {
+          const o = m.ball.owner, ours = (o ? o.side : m.ball.lastSide) === 'home', code = (ours ? ATT : DEF)[i];
+          if (code) { Snd.init(); held[i] = code; m.keys[code] = true; m.pressed[code] = true; }
+        }
+      }
+      if (!down && held[i]) { m.keys[held[i]] = false; delete held[i]; } // release the same key that was pressed
+    });
+    const x = pad.axes[0] || 0, y = pad.axes[1] || 0, on = Math.hypot(x, y) > 0.3;
+    const n = { KeyA: on && x < -0.38, KeyD: on && x > 0.38, KeyW: on && y < -0.38, KeyS: on && y > 0.38 };
+    for (const k in n) if (!!dirs[k] !== n[k]) { dirs[k] = n[k]; m.keys[k] = n[k]; } // only on change, so the keyboard still works
+  }
+  requestAnimationFrame(poll);
+})();
+
+document.head.insertAdjacentHTML('beforeend', '<style>body.pad button:focus,body.pad select:focus{outline:3px solid #ffd23f;outline-offset:2px}</style>');
+
 /* ---- wiring ---- */
 $('b-play').onclick = () => { Snd.init(); show('s-teams'); };
 $('b-mute').onclick = () => { unlockAudio(); toggleMute(); };
@@ -3883,7 +3994,8 @@ const SZ_AGES = {
   ars: { 1: 31, 13: 32, 30: 26, 2: 25, 3: 22, 4: 29, 5: 24, 6: 28, 12: 25, 15: 29, 33: 24, 49: 20, 8: 27, 10: 28, 23: 30, 36: 27, 39: 29, 41: 27, 7: 25, 14: 28, 17: 24, 20: 24, 29: 27 },
   mci: { 1: 27, 13: 34, 28: 34, 3: 29, 6: 26, 21: 25, 22: 20, 24: 24, 33: 21, 45: 22, 82: 22, 5: 24, 8: 32, 10: 23, 17: 25, 27: 28, 32: 19, 47: 26, 7: 26, 9: 26, 11: 24, 37: 22, 42: 26 },
   cry: { 1: 29, 31: 32, 44: 33, 3: 27, 4: 23, 5: 28, 6: 20, 17: 28, 21: 18, 25: 22, 26: 26, 30: 27, 33: 29, 7: 28, 8: 32, 10: 24, 11: 27, 12: 19, 18: 30, 19: 31, 20: 22, 23: 25, 24: 22, 28: 26, 29: 25, 9: 27, 14: 29, 22: 26 },
-  sun: { 22: 23, 21: 36, 31: 23, 15: 30, 5: 27, 20: 29, 17: 32, 12: 35, 6: 20, 4: 28, 13: 32, 32: 24, 34: 34, 27: 22, 28: 26, 11: 19, 19: 22, 29: 21, 8: 31, 9: 24, 18: 26, 7: 21, 39: 21, 10: 23, 14: 23, 37: 21, 57: 21 }
+  sun: { 22: 23, 21: 36, 31: 23, 15: 30, 5: 27, 20: 29, 17: 32, 12: 35, 6: 20, 4: 28, 13: 32, 32: 24, 34: 34, 27: 22, 28: 26, 11: 19, 19: 22, 29: 21, 8: 31, 9: 24, 18: 26, 7: 21, 39: 21, 10: 23, 14: 23, 37: 21, 57: 21 },
+  hul: { 1: 33, 12: 31, 19: 24, 2: 31, 3: 26, 4: 23, 6: 33, 15: 34, 17: 31, 18: 22, 22: 19, 23: 31, 32: 22, 5: 31, 8: 24, 14: 21, 20: 22, 21: 24, 24: 22, 25: 32, 26: 29, 27: 27, 29: 23, 33: 27, 36: 20, 42: 23, 7: 27, 9: 30, 10: 24, 11: 24, 28: 22, 47: 19, 50: 22 }
 };
 const szRealAge = k => { const m = /^([a-z]+)(\d+)$/.exec(k || ''); return m && SZ_AGES[m[1]] ? SZ_AGES[m[1]][+m[2]] : undefined; };
 const szPotFor = (p, r) => p.age <= 27 ? Math.min(94, p.ovr + Math.round((28 - p.age) * (0.35 + 0.9 * r()) * (p.age < 22 ? 1.0 : 0.7) * Math.max(0.4, 1 - Math.max(0, p.ovr - 78) * 0.04))) : p.ovr;
@@ -4680,8 +4792,9 @@ const MP = {
     const tv = App.opts.time, wv = App.opts.weather;
     mp.night = tv === 'night' ? true : tv === 'day' ? false : Math.random() < 0.3;
     mp.rain = wv === 'rain' ? true : wv === 'clear' ? false : Math.random() < 0.1;
-    const cfg = { homeId: App.home.id, awayId: gt.id, homeKit: kitsOf(App.home).indexOf(App.kits.home), awayKit: ks.indexOf(ak), homeLU: { ids: App.lineup.ids, bench: App.lineup.bench || [], formation: App.lineup.formation }, awayLU: mp.awayLU, min: App.opts.minutes, pace: App.opts.pace, night: mp.night, rain: mp.rain };
+    const cfg = { homeId: App.home.id, awayId: gt.id, homeKit: kitsOf(App.home).indexOf(App.kits.home), awayKit: ks.indexOf(ak), homeLU: { ids: App.lineup.ids, bench: App.lineup.bench || [], formation: App.lineup.formation }, awayLU: mp.awayLU, min: App.opts.minutes, pace: App.opts.pace, night: mp.night, rain: mp.rain, refRoll: Math.random() };
     mpSend('start', cfg);
+    App.mp.refRoll = cfg.refRoll;
     $('b-kick').disabled = false; $('b-kick').textContent = 'Ready';
     startMatch(false);
   },
@@ -4691,7 +4804,7 @@ const MP = {
     App.home = mine; App.away = theirs;
     App.kits = { home: kitsOf(mine)[cfg.awayKit] || mine.kit, away: kitsOf(theirs)[cfg.homeKit] || theirs.kit };
     App.opts.minutes = cfg.min; App.opts.pace = cfg.pace;
-    App.match = new Match({ home: mine, away: theirs, homeLU: cfg.awayLU, awayLU: cfg.homeLU, minutes: cfg.min, diff: 1, pace: cfg.pace, kits: App.kits, human: 'home' });
+    App.match = new Match({ home: mine, away: theirs, homeLU: cfg.awayLU, awayLU: cfg.homeLU, minutes: cfg.min, diff: 1, pace: cfg.pace, kits: App.kits, human: 'home', refRoll: cfg.refRoll });
     App.match.night = cfg.night; App.match.rain = cfg.rain; App.match.mirror = true;
     $('b-kick').disabled = false; $('b-kick').textContent = 'Ready';
     startMatchCommon(App.match, false);
